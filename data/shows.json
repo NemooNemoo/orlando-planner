@@ -2480,12 +2480,6 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2026-11-28T17:45-05:00",
-    "id": "c85d936f-c5b7-490b-880b-6f0bf44ba557",
-    "name": "DreamWorks Imagination Celebration",
-    "start": "2026-11-28T17:45-05:00"
-   },
-   {
     "end": "2026-11-28T18:30-05:00",
     "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
     "name": "The Tales of Beedle the Bard",
@@ -2502,5 +2496,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-11-28T17:46-05:00"
+ "updated": "2026-11-28T18:01-05:00"
 }
