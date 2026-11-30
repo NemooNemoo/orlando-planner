@@ -1420,12 +1420,6 @@
     "start": "2026-11-30T18:15-05:00"
    },
    {
-    "end": "2026-11-30T18:25-05:00",
-    "id": "e6838b82-9927-4ab4-adee-5ceb9c12ce43",
-    "name": "Between Morocco & France Pavilions – Hanukkah Storyteller",
-    "start": "2026-11-30T18:25-05:00"
-   },
-   {
     "end": "2026-11-30T18:30-05:00",
     "id": "15041177-f4eb-4a2f-ba20-a143134e9694",
     "name": "Candlelight Processional at EPCOT International Festival of the Holidays",
@@ -1517,18 +1511,6 @@
    }
   ],
   "epic_universe": [
-   {
-    "end": "2026-11-30T17:20-05:00",
-    "id": "e3dd1ecd-f674-4aa7-83d9-9c7b4a8c886d",
-    "name": "The Untrainable Dragon",
-    "start": "2026-11-30T17:20-05:00"
-   },
-   {
-    "end": "2026-11-30T17:30-05:00",
-    "id": "9c409ec9-a805-456c-96fc-d867cc5bc81b",
-    "name": "Le Cirque Arcanus™",
-    "start": "2026-11-30T17:30-05:00"
-   },
    {
     "end": "2026-11-30T17:40-05:00",
     "id": "4cd6ac88-3945-49bb-ad20-2ce04a3f9628",
@@ -2158,12 +2140,6 @@
   ],
   "islands_of_adventure": [
    {
-    "end": "2026-11-30T17:20-05:00",
-    "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
-    "name": "Raptor Encounter",
-    "start": "2026-11-30T17:20-05:00"
-   },
-   {
     "end": "2026-11-30T17:40-05:00",
     "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
     "name": "Raptor Encounter",
@@ -2382,5 +2358,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-11-30T17:15-05:00"
+ "updated": "2026-11-30T17:31-05:00"
 }
