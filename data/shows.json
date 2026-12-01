@@ -1458,12 +1458,6 @@
   ],
   "epic_universe": [
    {
-    "end": "2026-12-01T18:10-05:00",
-    "id": "e3dd1ecd-f674-4aa7-83d9-9c7b4a8c886d",
-    "name": "The Untrainable Dragon",
-    "start": "2026-12-01T18:10-05:00"
-   },
-   {
     "end": "2026-12-01T18:40-05:00",
     "id": "4cd6ac88-3945-49bb-ad20-2ce04a3f9628",
     "name": "Meet Mario and Luigi",
@@ -2007,12 +2001,6 @@
    },
    {
     "end": "2026-12-01T17:35-05:00",
-    "id": "1bbce25c-36eb-4d16-9216-4a1bbd46932b",
-    "name": "Disney Jr. Mickey Mouse Clubhouse Live!",
-    "start": "2026-12-01T17:35-05:00"
-   },
-   {
-    "end": "2026-12-01T17:35-05:00",
     "id": "a7763ca6-bca3-4e78-b75c-22886aa06bec",
     "name": "The Little Mermaid – A Musical Adventure",
     "start": "2026-12-01T17:35-05:00"
@@ -2405,5 +2393,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-01T18:01-05:00"
+ "updated": "2026-12-01T18:15-05:00"
 }
