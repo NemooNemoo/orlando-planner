@@ -935,12 +935,6 @@
    },
    {
     "end": "2026-12-04T14:15-05:00",
-    "id": "2ebce841-be26-42e3-a552-393dc995cfe8",
-    "name": "Meet Pluto Near EPCOT Main Entrance",
-    "start": "2026-12-04T14:15-05:00"
-   },
-   {
-    "end": "2026-12-04T14:15-05:00",
     "id": "67b07a13-cfdf-45b0-a464-8e315a31312c",
     "name": "Norway Pavilion – A Mischievous Magical Barn Santa",
     "start": "2026-12-04T14:15-05:00"
@@ -1076,12 +1070,6 @@
     "id": "83fed9d1-c25f-497c-ab8e-21e4dd7ce655",
     "name": "Sergio",
     "start": "2026-12-04T15:10-05:00"
-   },
-   {
-    "end": "2026-12-04T15:15-05:00",
-    "id": "2ebce841-be26-42e3-a552-393dc995cfe8",
-    "name": "Meet Pluto Near EPCOT Main Entrance",
-    "start": "2026-12-04T15:15-05:00"
    },
    {
     "end": "2026-12-04T15:15-05:00",
@@ -1481,24 +1469,6 @@
    }
   ],
   "epic_universe": [
-   {
-    "end": "2026-12-04T15:00-05:00",
-    "id": "51dbb526-42a7-4965-a921-d37294a39619",
-    "name": "Meet Captain Cacao",
-    "start": "2026-12-04T15:00-05:00"
-   },
-   {
-    "end": "2026-12-04T15:00-05:00",
-    "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
-    "name": "Meet Princess Peach",
-    "start": "2026-12-04T15:00-05:00"
-   },
-   {
-    "end": "2026-12-04T15:15-05:00",
-    "id": "9c409ec9-a805-456c-96fc-d867cc5bc81b",
-    "name": "Le Cirque Arcanus™",
-    "start": "2026-12-04T15:15-05:00"
-   },
    {
     "end": "2026-12-04T15:40-05:00",
     "id": "e3dd1ecd-f674-4aa7-83d9-9c7b4a8c886d",
@@ -2248,12 +2218,6 @@
   ],
   "islands_of_adventure": [
    {
-    "end": "2026-12-04T15:00-05:00",
-    "id": "cc2f2601-09d2-43b8-83ef-2a367b929761",
-    "name": "Triwizard Spirit Rally",
-    "start": "2026-12-04T15:00-05:00"
-   },
-   {
     "end": "2026-12-04T15:15-05:00",
     "id": "ea72aa9c-3d89-4593-9fe8-ff25c88289a8",
     "name": "Classic Comic Book Characters",
@@ -2314,6 +2278,12 @@
     "start": "2026-12-04T16:00-05:00"
    },
    {
+    "end": "2026-12-04T16:00-05:00",
+    "id": "680e7dd6-fda1-4609-935c-2c47e2485207",
+    "name": "Who-ville Tree Lot",
+    "start": "2026-12-04T16:00-05:00"
+   },
+   {
     "end": "2026-12-04T16:15-05:00",
     "id": "f6d4294c-8825-4712-a891-36d45b5eb0f4",
     "name": "Seuss Character Zone",
@@ -2353,6 +2323,12 @@
     "end": "2026-12-04T17:00-05:00",
     "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
     "name": "Raptor Encounter",
+    "start": "2026-12-04T17:00-05:00"
+   },
+   {
+    "end": "2026-12-04T17:00-05:00",
+    "id": "680e7dd6-fda1-4609-935c-2c47e2485207",
+    "name": "Who-ville Tree Lot",
     "start": "2026-12-04T17:00-05:00"
    },
    {
@@ -2684,66 +2660,6 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2026-12-04T15:00-05:00",
-    "id": "1524b67b-4984-4a80-9d9f-753b8482c6f0",
-    "name": "Celestina Warbeck and the Banshees",
-    "start": "2026-12-04T15:00-05:00"
-   },
-   {
-    "end": "2026-12-04T15:00-05:00",
-    "id": "a54b961b-06d3-492c-88b5-201cb32399c2",
-    "name": "DreamWorks Character Zone",
-    "start": "2026-12-04T15:00-05:00"
-   },
-   {
-    "end": "2026-12-04T15:00-05:00",
-    "id": "9a91e867-461f-45b2-ac4d-cd21176a2643",
-    "name": "Earl the Squirrel Meet & Greet",
-    "start": "2026-12-04T15:00-05:00"
-   },
-   {
-    "end": "2026-12-04T15:00-05:00",
-    "id": "a492aa01-6f29-43f0-9aec-8adcb8da4674",
-    "name": "Meet The TRANSFORMERS™",
-    "start": "2026-12-04T15:00-05:00"
-   },
-   {
-    "end": "2026-12-04T15:00-05:00",
-    "id": "2436bad1-f319-44d5-98ac-a283b81956c6",
-    "name": "The Bourne Stuntacular",
-    "start": "2026-12-04T15:00-05:00"
-   },
-   {
-    "end": "2026-12-04T15:00-05:00",
-    "id": "fa701040-b46a-4291-afb9-b8dc2c8e9a16",
-    "name": "¡Vamos! – Báilalo",
-    "start": "2026-12-04T15:00-05:00"
-   },
-   {
-    "end": "2026-12-04T15:05-05:00",
-    "id": "55222885-493c-4280-b295-6fd7c609f12d",
-    "name": "Hollywood Character Zone",
-    "start": "2026-12-04T15:05-05:00"
-   },
-   {
-    "end": "2026-12-04T15:10-05:00",
-    "id": "a54b961b-06d3-492c-88b5-201cb32399c2",
-    "name": "DreamWorks Character Zone",
-    "start": "2026-12-04T15:10-05:00"
-   },
-   {
-    "end": "2026-12-04T15:10-05:00",
-    "id": "17dd3a01-3127-4e22-8d73-35680fa8b034",
-    "name": "Illumination Theater",
-    "start": "2026-12-04T15:10-05:00"
-   },
-   {
-    "end": "2026-12-04T15:10-05:00",
-    "id": "333c6657-2a9f-4423-a7a2-bf0230bf669a",
-    "name": "Shrek’s Swamp Meet",
-    "start": "2026-12-04T15:10-05:00"
-   },
-   {
     "end": "2026-12-04T15:20-05:00",
     "id": "41d282f8-2015-4caa-9591-9faa948e263e",
     "name": "Beat Builders",
@@ -2976,5 +2892,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-04T15:01-05:00"
+ "updated": "2026-12-04T15:15-05:00"
 }
