@@ -1536,18 +1536,6 @@
   ],
   "epic_universe": [
    {
-    "end": "2026-12-05T16:00-05:00",
-    "id": "51dbb526-42a7-4965-a921-d37294a39619",
-    "name": "Meet Captain Cacao",
-    "start": "2026-12-05T16:00-05:00"
-   },
-   {
-    "end": "2026-12-05T16:00-05:00",
-    "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
-    "name": "Meet Princess Peach",
-    "start": "2026-12-05T16:00-05:00"
-   },
-   {
     "end": "2026-12-05T16:30-05:00",
     "id": "e3dd1ecd-f674-4aa7-83d9-9c7b4a8c886d",
     "name": "The Untrainable Dragon",
@@ -2624,30 +2612,6 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2026-12-05T16:05-05:00",
-    "id": "9a91e867-461f-45b2-ac4d-cd21176a2643",
-    "name": "Earl the Squirrel Meet & Greet",
-    "start": "2026-12-05T16:05-05:00"
-   },
-   {
-    "end": "2026-12-05T16:05-05:00",
-    "id": "55222885-493c-4280-b295-6fd7c609f12d",
-    "name": "Hollywood Character Zone",
-    "start": "2026-12-05T16:05-05:00"
-   },
-   {
-    "end": "2026-12-05T16:10-05:00",
-    "id": "a54b961b-06d3-492c-88b5-201cb32399c2",
-    "name": "DreamWorks Character Zone",
-    "start": "2026-12-05T16:10-05:00"
-   },
-   {
-    "end": "2026-12-05T16:10-05:00",
-    "id": "17dd3a01-3127-4e22-8d73-35680fa8b034",
-    "name": "Illumination Theater",
-    "start": "2026-12-05T16:10-05:00"
-   },
-   {
     "end": "2026-12-05T16:15-05:00",
     "id": "a492aa01-6f29-43f0-9aec-8adcb8da4674",
     "name": "Meet The TRANSFORMERS™",
@@ -2736,5 +2700,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-05T16:01-05:00"
+ "updated": "2026-12-05T16:15-05:00"
 }
