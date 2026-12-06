@@ -20,6 +20,12 @@
     "start": "2026-12-06T08:15-05:00"
    },
    {
+    "end": "2026-12-06T12:15-05:00",
+    "id": "f526f3ab-190b-4576-8c79-e2968d171b4e",
+    "name": "Meet Moana at Character Landing",
+    "start": "2026-12-06T08:30-05:00"
+   },
+   {
     "end": "2026-12-06T13:55-05:00",
     "id": "a08d9f84-fbdf-45f3-9b68-645d296de307",
     "name": "DiVine",
@@ -296,6 +302,12 @@
     "start": "2026-12-06T13:45-05:00"
    },
    {
+    "end": "2026-12-06T15:45-05:00",
+    "id": "f526f3ab-190b-4576-8c79-e2968d171b4e",
+    "name": "Meet Moana at Character Landing",
+    "start": "2026-12-06T13:45-05:00"
+   },
+   {
     "end": "2026-12-06T14:00-05:00",
     "id": "f7830bfd-3d25-4ba2-8021-b0d429ef0193",
     "name": "Eco-Rhythmics",
@@ -520,12 +532,6 @@
     "start": "2026-12-06T09:30-05:00"
    },
    {
-    "end": "2026-12-06T09:30-05:00",
-    "id": "2ebce841-be26-42e3-a552-393dc995cfe8",
-    "name": "Meet Pluto Near EPCOT Main Entrance",
-    "start": "2026-12-06T09:30-05:00"
-   },
-   {
     "end": "2026-12-06T09:45-05:00",
     "id": "fd8afd63-0cb5-4f77-b47b-fb277f12d9f8",
     "name": "¡Celebración Encanto!",
@@ -565,12 +571,6 @@
     "end": "2026-12-06T10:30-05:00",
     "id": "5d3bdec3-8484-4aca-b192-e9735a41a316",
     "name": "Meet One of the Three Caballeros in Mexico",
-    "start": "2026-12-06T10:30-05:00"
-   },
-   {
-    "end": "2026-12-06T10:30-05:00",
-    "id": "2ebce841-be26-42e3-a552-393dc995cfe8",
-    "name": "Meet Pluto Near EPCOT Main Entrance",
     "start": "2026-12-06T10:30-05:00"
    },
    {
@@ -649,12 +649,6 @@
     "end": "2026-12-06T11:30-05:00",
     "id": "5d3bdec3-8484-4aca-b192-e9735a41a316",
     "name": "Meet One of the Three Caballeros in Mexico",
-    "start": "2026-12-06T11:30-05:00"
-   },
-   {
-    "end": "2026-12-06T11:30-05:00",
-    "id": "2ebce841-be26-42e3-a552-393dc995cfe8",
-    "name": "Meet Pluto Near EPCOT Main Entrance",
     "start": "2026-12-06T11:30-05:00"
    },
    {
@@ -971,12 +965,6 @@
    },
    {
     "end": "2026-12-06T14:15-05:00",
-    "id": "2ebce841-be26-42e3-a552-393dc995cfe8",
-    "name": "Meet Pluto Near EPCOT Main Entrance",
-    "start": "2026-12-06T14:15-05:00"
-   },
-   {
-    "end": "2026-12-06T14:15-05:00",
     "id": "67b07a13-cfdf-45b0-a464-8e315a31312c",
     "name": "Norway Pavilion – A Mischievous Magical Barn Santa",
     "start": "2026-12-06T14:15-05:00"
@@ -1115,12 +1103,6 @@
    },
    {
     "end": "2026-12-06T15:15-05:00",
-    "id": "2ebce841-be26-42e3-a552-393dc995cfe8",
-    "name": "Meet Pluto Near EPCOT Main Entrance",
-    "start": "2026-12-06T15:15-05:00"
-   },
-   {
-    "end": "2026-12-06T15:15-05:00",
     "id": "c5f6c7e4-d5cd-4d71-8e02-57d8bb43b3ba",
     "name": "Voices of Liberty - Voices of the Season",
     "start": "2026-12-06T15:15-05:00"
@@ -1189,12 +1171,6 @@
     "end": "2026-12-06T15:45-05:00",
     "id": "e6838b82-9927-4ab4-adee-5ceb9c12ce43",
     "name": "Between Morocco & France Pavilions – Hanukkah Storyteller",
-    "start": "2026-12-06T15:45-05:00"
-   },
-   {
-    "end": "2026-12-06T15:45-05:00",
-    "id": "2ebce841-be26-42e3-a552-393dc995cfe8",
-    "name": "Meet Pluto Near EPCOT Main Entrance",
     "start": "2026-12-06T15:45-05:00"
    },
    {
@@ -4002,5 +3978,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-06T08:30-05:00"
+ "updated": "2026-12-06T08:45-05:00"
 }
