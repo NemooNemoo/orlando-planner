@@ -464,12 +464,6 @@
     "start": "2026-12-06T16:30-05:00"
    },
    {
-    "end": "2026-12-06T16:45-05:00",
-    "id": "d8214ba6-22a7-4a92-8977-bae3779d5c4c",
-    "name": "Feathered Friends in Flight!",
-    "start": "2026-12-06T16:45-05:00"
-   },
-   {
     "end": "2026-12-06T17:00-05:00",
     "id": "52be1d78-e0b4-433f-b1ce-0be4f7053813",
     "name": "Beats and Strings",
@@ -2720,18 +2714,6 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2026-12-06T13:20-05:00",
-    "id": "a492aa01-6f29-43f0-9aec-8adcb8da4674",
-    "name": "Meet The TRANSFORMERS™",
-    "start": "2026-12-06T13:20-05:00"
-   },
-   {
-    "end": "2026-12-06T13:20-05:00",
-    "id": "2f4690b4-72b0-4845-bcce-9e735397d60b",
-    "name": "The Blues Brothers® Show",
-    "start": "2026-12-06T13:20-05:00"
-   },
-   {
     "end": "2026-12-06T13:30-05:00",
     "id": "1524b67b-4984-4a80-9d9f-753b8482c6f0",
     "name": "Celestina Warbeck and the Banshees",
@@ -3246,5 +3228,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-06T13:15-05:00"
+ "updated": "2026-12-06T13:31-05:00"
 }
