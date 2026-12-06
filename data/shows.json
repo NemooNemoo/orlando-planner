@@ -2223,18 +2223,6 @@
   ],
   "islands_of_adventure": [
    {
-    "end": "2026-12-05T22:15-05:00",
-    "id": "2e025f01-a951-4499-b847-07893398b2c1",
-    "name": "The Magic of Christmas at Hogwarts™ Castle",
-    "start": "2026-12-05T22:15-05:00"
-   },
-   {
-    "end": "2026-12-05T22:20-05:00",
-    "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
-    "name": "Raptor Encounter",
-    "start": "2026-12-05T22:20-05:00"
-   },
-   {
     "end": "2026-12-05T22:40-05:00",
     "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
     "name": "Raptor Encounter",
@@ -2494,5 +2482,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-05T22:15-05:00"
+ "updated": "2026-12-05T22:31-05:00"
 }
