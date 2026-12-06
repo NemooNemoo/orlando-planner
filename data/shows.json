@@ -689,12 +689,6 @@
    },
    {
     "end": "2026-12-06T11:45-05:00",
-    "id": "f8dfc8f9-09e8-4b8c-b478-ee0d926eb76a",
-    "name": "United Kingdom Pavilion – Father Christmas",
-    "start": "2026-12-06T11:45-05:00"
-   },
-   {
-    "end": "2026-12-06T11:45-05:00",
     "id": "fd8afd63-0cb5-4f77-b47b-fb277f12d9f8",
     "name": "¡Celebración Encanto!",
     "start": "2026-12-06T11:45-05:00"
@@ -784,12 +778,6 @@
     "start": "2026-12-06T12:30-05:00"
    },
    {
-    "end": "2026-12-06T12:30-05:00",
-    "id": "f8dfc8f9-09e8-4b8c-b478-ee0d926eb76a",
-    "name": "United Kingdom Pavilion – Father Christmas",
-    "start": "2026-12-06T12:30-05:00"
-   },
-   {
     "end": "2026-12-06T12:40-05:00",
     "id": "8e1a9a60-9311-4f79-b6a8-1b5172e4f7c9",
     "name": "Entertainment at Germany Gazebo",
@@ -860,12 +848,6 @@
     "id": "c5f6c7e4-d5cd-4d71-8e02-57d8bb43b3ba",
     "name": "Voices of Liberty - Voices of the Season",
     "start": "2026-12-06T13:00-05:00"
-   },
-   {
-    "end": "2026-12-06T13:20-05:00",
-    "id": "f8dfc8f9-09e8-4b8c-b478-ee0d926eb76a",
-    "name": "United Kingdom Pavilion – Father Christmas",
-    "start": "2026-12-06T13:20-05:00"
    },
    {
     "end": "2026-12-06T13:25-05:00",
@@ -962,12 +944,6 @@
     "id": "99087d9a-4380-4ab6-b088-20816e233c6f",
     "name": "Meet Asha Near World Showcase Plaza",
     "start": "2026-12-06T14:00-05:00"
-   },
-   {
-    "end": "2026-12-06T14:05-05:00",
-    "id": "f8dfc8f9-09e8-4b8c-b478-ee0d926eb76a",
-    "name": "United Kingdom Pavilion – Father Christmas",
-    "start": "2026-12-06T14:05-05:00"
    },
    {
     "end": "2026-12-06T14:10-05:00",
@@ -1186,12 +1162,6 @@
     "start": "2026-12-06T15:45-05:00"
    },
    {
-    "end": "2026-12-06T15:50-05:00",
-    "id": "f8dfc8f9-09e8-4b8c-b478-ee0d926eb76a",
-    "name": "United Kingdom Pavilion – Father Christmas",
-    "start": "2026-12-06T15:50-05:00"
-   },
-   {
     "end": "2026-12-06T15:55-05:00",
     "id": "8e1a9a60-9311-4f79-b6a8-1b5172e4f7c9",
     "name": "Entertainment at Germany Gazebo",
@@ -1282,12 +1252,6 @@
     "start": "2026-12-06T16:45-05:00"
    },
    {
-    "end": "2026-12-06T16:45-05:00",
-    "id": "f8dfc8f9-09e8-4b8c-b478-ee0d926eb76a",
-    "name": "United Kingdom Pavilion – Father Christmas",
-    "start": "2026-12-06T16:45-05:00"
-   },
-   {
     "end": "2026-12-06T16:55-05:00",
     "id": "67b07a13-cfdf-45b0-a464-8e315a31312c",
     "name": "Norway Pavilion – A Mischievous Magical Barn Santa",
@@ -1360,12 +1324,6 @@
     "start": "2026-12-06T17:35-05:00"
    },
    {
-    "end": "2026-12-06T17:35-05:00",
-    "id": "f8dfc8f9-09e8-4b8c-b478-ee0d926eb76a",
-    "name": "United Kingdom Pavilion – Father Christmas",
-    "start": "2026-12-06T17:35-05:00"
-   },
-   {
     "end": "2026-12-06T17:40-05:00",
     "id": "59077748-411e-432e-bb9b-4b77942e5a50",
     "name": "Italy Pavilion – La Befana",
@@ -1429,12 +1387,6 @@
     "end": "2026-12-06T18:30-05:00",
     "id": "67b07a13-cfdf-45b0-a464-8e315a31312c",
     "name": "Norway Pavilion – A Mischievous Magical Barn Santa",
-    "start": "2026-12-06T18:30-05:00"
-   },
-   {
-    "end": "2026-12-06T18:30-05:00",
-    "id": "f8dfc8f9-09e8-4b8c-b478-ee0d926eb76a",
-    "name": "United Kingdom Pavilion – Father Christmas",
     "start": "2026-12-06T18:30-05:00"
    },
    {
@@ -2392,12 +2344,6 @@
   ],
   "islands_of_adventure": [
    {
-    "end": "2026-12-06T10:15-05:00",
-    "id": "6b75fcf4-ba04-4363-984a-4be8c9afb299",
-    "name": "The Grinchmas™ Who-liday Spectacular",
-    "start": "2026-12-06T10:15-05:00"
-   },
-   {
     "end": "2026-12-06T10:30-05:00",
     "id": "ea72aa9c-3d89-4593-9fe8-ff25c88289a8",
     "name": "Classic Comic Book Characters",
@@ -3079,30 +3025,6 @@
    }
   ],
   "universal_studios_florida": [
-   {
-    "end": "2026-12-06T10:15-05:00",
-    "id": "14af192d-dfce-4bdb-bf5c-1c1957499a6a",
-    "name": "Meet SpongeBob SquarePants and Friends",
-    "start": "2026-12-06T10:15-05:00"
-   },
-   {
-    "end": "2026-12-06T10:20-05:00",
-    "id": "17dd3a01-3127-4e22-8d73-35680fa8b034",
-    "name": "Illumination Theater",
-    "start": "2026-12-06T10:20-05:00"
-   },
-   {
-    "end": "2026-12-06T10:20-05:00",
-    "id": "333c6657-2a9f-4423-a7a2-bf0230bf669a",
-    "name": "Shrek’s Swamp Meet",
-    "start": "2026-12-06T10:20-05:00"
-   },
-   {
-    "end": "2026-12-06T10:25-05:00",
-    "id": "a492aa01-6f29-43f0-9aec-8adcb8da4674",
-    "name": "Meet The TRANSFORMERS™",
-    "start": "2026-12-06T10:25-05:00"
-   },
    {
     "end": "2026-12-06T10:30-05:00",
     "id": "a54b961b-06d3-492c-88b5-201cb32399c2",
@@ -3948,5 +3870,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-06T10:15-05:00"
+ "updated": "2026-12-06T10:30-05:00"
 }
