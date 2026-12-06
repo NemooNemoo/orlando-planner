@@ -2984,12 +2984,6 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2026-12-06T10:45-05:00",
-    "id": "14af192d-dfce-4bdb-bf5c-1c1957499a6a",
-    "name": "Meet SpongeBob SquarePants and Friends",
-    "start": "2026-12-06T10:45-05:00"
-   },
-   {
     "end": "2026-12-06T11:00-05:00",
     "id": "41d282f8-2015-4caa-9591-9faa948e263e",
     "name": "Beat Builders",
@@ -3095,6 +3089,12 @@
     "end": "2026-12-06T11:30-05:00",
     "id": "55222885-493c-4280-b295-6fd7c609f12d",
     "name": "Hollywood Character Zone",
+    "start": "2026-12-06T11:30-05:00"
+   },
+   {
+    "end": "2026-12-06T11:30-05:00",
+    "id": "1cf7e8a5-6611-44a9-acf1-fbff7a835056",
+    "name": "Universal Horror Make-Up Show featuring Blumhouse",
     "start": "2026-12-06T11:30-05:00"
    },
    {
@@ -3281,6 +3281,12 @@
     "end": "2026-12-06T13:00-05:00",
     "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
     "name": "The Tales of Beedle the Bard",
+    "start": "2026-12-06T13:00-05:00"
+   },
+   {
+    "end": "2026-12-06T13:00-05:00",
+    "id": "1cf7e8a5-6611-44a9-acf1-fbff7a835056",
+    "name": "Universal Horror Make-Up Show featuring Blumhouse",
     "start": "2026-12-06T13:00-05:00"
    },
    {
@@ -3798,5 +3804,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-06T10:45-05:00"
+ "updated": "2026-12-06T11:01-05:00"
 }
