@@ -2446,12 +2446,6 @@
     "start": "2026-12-07T10:00-05:00"
    },
    {
-    "end": "2026-12-07T10:15-05:00",
-    "id": "6b75fcf4-ba04-4363-984a-4be8c9afb299",
-    "name": "The Grinchmas™ Who-liday Spectacular",
-    "start": "2026-12-07T10:15-05:00"
-   },
-   {
     "end": "2026-12-07T10:20-05:00",
     "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
     "name": "Raptor Encounter",
@@ -2506,12 +2500,6 @@
     "start": "2026-12-07T11:00-05:00"
    },
    {
-    "end": "2026-12-07T11:15-05:00",
-    "id": "6b75fcf4-ba04-4363-984a-4be8c9afb299",
-    "name": "The Grinchmas™ Who-liday Spectacular",
-    "start": "2026-12-07T11:15-05:00"
-   },
-   {
     "end": "2026-12-07T11:20-05:00",
     "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
     "name": "Raptor Encounter",
@@ -2564,12 +2552,6 @@
     "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
     "name": "Raptor Encounter",
     "start": "2026-12-07T12:00-05:00"
-   },
-   {
-    "end": "2026-12-07T12:15-05:00",
-    "id": "6b75fcf4-ba04-4363-984a-4be8c9afb299",
-    "name": "The Grinchmas™ Who-liday Spectacular",
-    "start": "2026-12-07T12:15-05:00"
    },
    {
     "end": "2026-12-07T12:20-05:00",
@@ -2630,12 +2612,6 @@
     "id": "680e7dd6-fda1-4609-935c-2c47e2485207",
     "name": "Who-ville Tree Lot",
     "start": "2026-12-07T13:00-05:00"
-   },
-   {
-    "end": "2026-12-07T13:15-05:00",
-    "id": "6b75fcf4-ba04-4363-984a-4be8c9afb299",
-    "name": "The Grinchmas™ Who-liday Spectacular",
-    "start": "2026-12-07T13:15-05:00"
    },
    {
     "end": "2026-12-07T13:20-05:00",
@@ -2758,12 +2734,6 @@
     "start": "2026-12-07T15:30-05:00"
    },
    {
-    "end": "2026-12-07T15:30-05:00",
-    "id": "6b75fcf4-ba04-4363-984a-4be8c9afb299",
-    "name": "The Grinchmas™ Who-liday Spectacular",
-    "start": "2026-12-07T15:30-05:00"
-   },
-   {
     "end": "2026-12-07T15:40-05:00",
     "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
     "name": "Raptor Encounter",
@@ -2818,12 +2788,6 @@
     "start": "2026-12-07T16:30-05:00"
    },
    {
-    "end": "2026-12-07T16:30-05:00",
-    "id": "6b75fcf4-ba04-4363-984a-4be8c9afb299",
-    "name": "The Grinchmas™ Who-liday Spectacular",
-    "start": "2026-12-07T16:30-05:00"
-   },
-   {
     "end": "2026-12-07T16:40-05:00",
     "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
     "name": "Raptor Encounter",
@@ -2854,22 +2818,10 @@
     "start": "2026-12-07T17:20-05:00"
    },
    {
-    "end": "2026-12-07T17:30-05:00",
-    "id": "6b75fcf4-ba04-4363-984a-4be8c9afb299",
-    "name": "The Grinchmas™ Who-liday Spectacular",
-    "start": "2026-12-07T17:30-05:00"
-   },
-   {
     "end": "2026-12-07T17:40-05:00",
     "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
     "name": "Raptor Encounter",
     "start": "2026-12-07T17:40-05:00"
-   },
-   {
-    "end": "2026-12-07T18:30-05:00",
-    "id": "6b75fcf4-ba04-4363-984a-4be8c9afb299",
-    "name": "The Grinchmas™ Who-liday Spectacular",
-    "start": "2026-12-07T18:30-05:00"
    }
   ],
   "magic_kingdom": [
@@ -4002,5 +3954,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-07T09:30-05:00"
+ "updated": "2026-12-07T09:45-05:00"
 }
