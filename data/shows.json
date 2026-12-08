@@ -1518,12 +1518,6 @@
   ],
   "epic_universe": [
    {
-    "end": "2026-12-08T15:40-05:00",
-    "id": "e3dd1ecd-f674-4aa7-83d9-9c7b4a8c886d",
-    "name": "The Untrainable Dragon",
-    "start": "2026-12-08T15:40-05:00"
-   },
-   {
     "end": "2026-12-08T15:50-05:00",
     "id": "4cd6ac88-3945-49bb-ad20-2ce04a3f9628",
     "name": "Meet Mario and Luigi",
@@ -2248,12 +2242,6 @@
   ],
   "islands_of_adventure": [
    {
-    "end": "2026-12-08T15:40-05:00",
-    "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
-    "name": "Raptor Encounter",
-    "start": "2026-12-08T15:40-05:00"
-   },
-   {
     "end": "2026-12-08T15:45-05:00",
     "id": "ea72aa9c-3d89-4593-9fe8-ff25c88289a8",
     "name": "Classic Comic Book Characters",
@@ -2660,30 +2648,6 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2026-12-08T15:35-05:00",
-    "id": "55222885-493c-4280-b295-6fd7c609f12d",
-    "name": "Hollywood Character Zone",
-    "start": "2026-12-08T15:35-05:00"
-   },
-   {
-    "end": "2026-12-08T15:40-05:00",
-    "id": "a54b961b-06d3-492c-88b5-201cb32399c2",
-    "name": "DreamWorks Character Zone",
-    "start": "2026-12-08T15:40-05:00"
-   },
-   {
-    "end": "2026-12-08T15:40-05:00",
-    "id": "bf89766b-1d19-428f-9e68-71e12f25287b",
-    "name": "Marilyn and the Diamond Bellas",
-    "start": "2026-12-08T15:40-05:00"
-   },
-   {
-    "end": "2026-12-08T15:40-05:00",
-    "id": "2f4690b4-72b0-4845-bcce-9e735397d60b",
-    "name": "The Blues Brothers® Show",
-    "start": "2026-12-08T15:40-05:00"
-   },
-   {
     "end": "2026-12-08T15:45-05:00",
     "id": "c85d936f-c5b7-490b-880b-6f0bf44ba557",
     "name": "DreamWorks Imagination Celebration",
@@ -2736,12 +2700,6 @@
     "id": "fa701040-b46a-4291-afb9-b8dc2c8e9a16",
     "name": "¡Vamos! – Báilalo",
     "start": "2026-12-08T16:00-05:00"
-   },
-   {
-    "end": "2026-12-08T16:05-05:00",
-    "id": "9a91e867-461f-45b2-ac4d-cd21176a2643",
-    "name": "Earl the Squirrel Meet & Greet",
-    "start": "2026-12-08T16:05-05:00"
    },
    {
     "end": "2026-12-08T16:05-05:00",
@@ -2847,6 +2805,12 @@
    },
    {
     "end": "2026-12-08T17:30-05:00",
+    "id": "1cf7e8a5-6611-44a9-acf1-fbff7a835056",
+    "name": "Universal Horror Make-Up Show featuring Blumhouse",
+    "start": "2026-12-08T17:30-05:00"
+   },
+   {
+    "end": "2026-12-08T17:30-05:00",
     "id": "249e91e4-69ad-44c9-b9db-6db394996fb3",
     "name": "Universal's Holiday Parade Featuring Macy's",
     "start": "2026-12-08T17:30-05:00"
@@ -2856,5 +2820,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-08T15:30-05:00"
+ "updated": "2026-12-08T15:45-05:00"
 }
