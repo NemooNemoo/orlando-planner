@@ -490,12 +490,6 @@
     "start": "2026-12-09T09:00-05:00"
    },
    {
-    "end": "2026-12-09T09:00-05:00",
-    "id": "2ebce841-be26-42e3-a552-393dc995cfe8",
-    "name": "Meet Pluto Near EPCOT Main Entrance",
-    "start": "2026-12-09T09:00-05:00"
-   },
-   {
     "end": "2026-12-09T18:30-05:00",
     "id": "33bd3bad-6803-4c5e-97ac-f7e31261a604",
     "name": "Meet Anna and Elsa at Royal Sommerhus",
@@ -514,12 +508,6 @@
     "start": "2026-12-09T09:30-05:00"
    },
    {
-    "end": "2026-12-09T09:30-05:00",
-    "id": "2ebce841-be26-42e3-a552-393dc995cfe8",
-    "name": "Meet Pluto Near EPCOT Main Entrance",
-    "start": "2026-12-09T09:30-05:00"
-   },
-   {
     "end": "2026-12-09T09:45-05:00",
     "id": "fd8afd63-0cb5-4f77-b47b-fb277f12d9f8",
     "name": "¡Celebración Encanto!",
@@ -535,12 +523,6 @@
     "end": "2026-12-09T10:00-05:00",
     "id": "5d3bdec3-8484-4aca-b192-e9735a41a316",
     "name": "Meet One of the Three Caballeros in Mexico",
-    "start": "2026-12-09T10:00-05:00"
-   },
-   {
-    "end": "2026-12-09T10:00-05:00",
-    "id": "2ebce841-be26-42e3-a552-393dc995cfe8",
-    "name": "Meet Pluto Near EPCOT Main Entrance",
     "start": "2026-12-09T10:00-05:00"
    },
    {
@@ -3990,5 +3972,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-09T07:45-05:00"
+ "updated": "2026-12-09T08:01-05:00"
 }
