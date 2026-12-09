@@ -551,12 +551,6 @@
    },
    {
     "end": "2026-12-09T10:45-05:00",
-    "id": "e9c1bff6-c9c1-4275-8f3d-44226f0fdfbb",
-    "name": "Meet Princess Aurora in France",
-    "start": "2026-12-09T10:45-05:00"
-   },
-   {
-    "end": "2026-12-09T10:45-05:00",
     "id": "fd8afd63-0cb5-4f77-b47b-fb277f12d9f8",
     "name": "¡Celebración Encanto!",
     "start": "2026-12-09T10:45-05:00"
@@ -673,12 +667,6 @@
     "end": "2026-12-09T11:55-05:00",
     "id": "99087d9a-4380-4ab6-b088-20816e233c6f",
     "name": "Meet Asha Near World Showcase Plaza",
-    "start": "2026-12-09T11:55-05:00"
-   },
-   {
-    "end": "2026-12-09T11:55-05:00",
-    "id": "e9c1bff6-c9c1-4275-8f3d-44226f0fdfbb",
-    "name": "Meet Princess Aurora in France",
     "start": "2026-12-09T11:55-05:00"
    },
    {
@@ -892,12 +880,6 @@
     "start": "2026-12-09T13:50-05:00"
    },
    {
-    "end": "2026-12-09T13:50-05:00",
-    "id": "e9c1bff6-c9c1-4275-8f3d-44226f0fdfbb",
-    "name": "Meet Princess Aurora in France",
-    "start": "2026-12-09T13:50-05:00"
-   },
-   {
     "end": "2026-12-09T13:55-05:00",
     "id": "59077748-411e-432e-bb9b-4b77942e5a50",
     "name": "Italy Pavilion – La Befana",
@@ -1057,12 +1039,6 @@
     "end": "2026-12-09T15:00-05:00",
     "id": "99087d9a-4380-4ab6-b088-20816e233c6f",
     "name": "Meet Asha Near World Showcase Plaza",
-    "start": "2026-12-09T15:00-05:00"
-   },
-   {
-    "end": "2026-12-09T15:00-05:00",
-    "id": "e9c1bff6-c9c1-4275-8f3d-44226f0fdfbb",
-    "name": "Meet Princess Aurora in France",
     "start": "2026-12-09T15:00-05:00"
    },
    {
@@ -2344,12 +2320,6 @@
     "start": "2026-12-09T11:00-05:00"
    },
    {
-    "end": "2026-12-09T11:00-05:00",
-    "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
-    "name": "Raptor Encounter",
-    "start": "2026-12-09T11:00-05:00"
-   },
-   {
     "end": "2026-12-09T11:15-05:00",
     "id": "6b75fcf4-ba04-4363-984a-4be8c9afb299",
     "name": "The Grinchmas™ Who-liday Spectacular",
@@ -2941,18 +2911,6 @@
    }
   ],
   "universal_studios_florida": [
-   {
-    "end": "2026-12-09T10:45-05:00",
-    "id": "14af192d-dfce-4bdb-bf5c-1c1957499a6a",
-    "name": "Meet SpongeBob SquarePants and Friends",
-    "start": "2026-12-09T10:45-05:00"
-   },
-   {
-    "end": "2026-12-09T10:50-05:00",
-    "id": "a492aa01-6f29-43f0-9aec-8adcb8da4674",
-    "name": "Meet The TRANSFORMERS™",
-    "start": "2026-12-09T10:50-05:00"
-   },
    {
     "end": "2026-12-09T11:00-05:00",
     "id": "41d282f8-2015-4caa-9591-9faa948e263e",
@@ -3810,5 +3768,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-09T10:45-05:00"
+ "updated": "2026-12-09T11:01-05:00"
 }
