@@ -1440,39 +1440,15 @@
   ],
   "epic_universe": [
    {
-    "end": "2026-12-09T12:05-05:00",
-    "id": "e3dd1ecd-f674-4aa7-83d9-9c7b4a8c886d",
-    "name": "The Untrainable Dragon",
-    "start": "2026-12-09T12:05-05:00"
-   },
-   {
-    "end": "2026-12-09T12:10-05:00",
-    "id": "9c409ec9-a805-456c-96fc-d867cc5bc81b",
-    "name": "Le Cirque Arcanus™",
-    "start": "2026-12-09T12:10-05:00"
-   },
-   {
     "end": "2026-12-09T12:30-05:00",
     "id": "51dbb526-42a7-4965-a921-d37294a39619",
     "name": "Meet Captain Cacao",
     "start": "2026-12-09T12:30-05:00"
    },
    {
-    "end": "2026-12-09T12:40-05:00",
-    "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
-    "name": "Meet Princess Peach",
-    "start": "2026-12-09T12:40-05:00"
-   },
-   {
     "end": "2026-12-09T12:50-05:00",
     "id": "4cd6ac88-3945-49bb-ad20-2ce04a3f9628",
     "name": "Meet Mario and Luigi",
-    "start": "2026-12-09T12:50-05:00"
-   },
-   {
-    "end": "2026-12-09T12:50-05:00",
-    "id": "e3dd1ecd-f674-4aa7-83d9-9c7b4a8c886d",
-    "name": "The Untrainable Dragon",
     "start": "2026-12-09T12:50-05:00"
    },
    {
@@ -1482,15 +1458,15 @@
     "start": "2026-12-09T12:55-05:00"
    },
    {
-    "end": "2026-12-09T13:40-05:00",
-    "id": "9c409ec9-a805-456c-96fc-d867cc5bc81b",
-    "name": "Le Cirque Arcanus™",
-    "start": "2026-12-09T13:40-05:00"
+    "end": "2026-12-09T12:55-05:00",
+    "id": "e3dd1ecd-f674-4aa7-83d9-9c7b4a8c886d",
+    "name": "The Untrainable Dragon",
+    "start": "2026-12-09T12:55-05:00"
    },
    {
     "end": "2026-12-09T13:40-05:00",
-    "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
-    "name": "Meet Princess Peach",
+    "id": "9c409ec9-a805-456c-96fc-d867cc5bc81b",
+    "name": "Le Cirque Arcanus™",
     "start": "2026-12-09T13:40-05:00"
    },
    {
@@ -2266,12 +2242,6 @@
   ],
   "islands_of_adventure": [
    {
-    "end": "2026-12-09T12:15-05:00",
-    "id": "6b75fcf4-ba04-4363-984a-4be8c9afb299",
-    "name": "The Grinchmas™ Who-liday Spectacular",
-    "start": "2026-12-09T12:15-05:00"
-   },
-   {
     "end": "2026-12-09T12:20-05:00",
     "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
     "name": "Raptor Encounter",
@@ -2617,6 +2587,12 @@
    },
    {
     "end": "2026-12-09T19:00-05:00",
+    "id": "166f2985-7b27-4eff-a8b3-29c3448ba198",
+    "name": "Meet Daring Disney Pals as Circus Stars at Pete's Silly Sideshow",
+    "start": "2026-12-09T10:00-05:00"
+   },
+   {
+    "end": "2026-12-09T19:00-05:00",
     "id": "b5d6d1d1-e960-4c8f-a8a4-b9748b386b64",
     "name": "Meet Dashing Disney Pals as Circus Stars at Pete's Silly Sideshow",
     "start": "2026-12-09T10:00-05:00"
@@ -2791,30 +2767,6 @@
    }
   ],
   "universal_studios_florida": [
-   {
-    "end": "2026-12-09T12:05-05:00",
-    "id": "a492aa01-6f29-43f0-9aec-8adcb8da4674",
-    "name": "Meet The TRANSFORMERS™",
-    "start": "2026-12-09T12:05-05:00"
-   },
-   {
-    "end": "2026-12-09T12:10-05:00",
-    "id": "9a91e867-461f-45b2-ac4d-cd21176a2643",
-    "name": "Earl the Squirrel Meet & Greet",
-    "start": "2026-12-09T12:10-05:00"
-   },
-   {
-    "end": "2026-12-09T12:10-05:00",
-    "id": "bf89766b-1d19-428f-9e68-71e12f25287b",
-    "name": "Marilyn and the Diamond Bellas",
-    "start": "2026-12-09T12:10-05:00"
-   },
-   {
-    "end": "2026-12-09T12:15-05:00",
-    "id": "14af192d-dfce-4bdb-bf5c-1c1957499a6a",
-    "name": "Meet SpongeBob SquarePants and Friends",
-    "start": "2026-12-09T12:15-05:00"
-   },
    {
     "end": "2026-12-09T12:20-05:00",
     "id": "17dd3a01-3127-4e22-8d73-35680fa8b034",
@@ -3456,5 +3408,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-09T12:01-05:00"
+ "updated": "2026-12-09T12:15-05:00"
 }
