@@ -2096,14 +2096,7 @@
     "start": "2026-12-10T21:30-05:00"
    }
   ],
-  "islands_of_adventure": [
-   {
-    "end": "2026-12-10T18:30-05:00",
-    "id": "6b75fcf4-ba04-4363-984a-4be8c9afb299",
-    "name": "The Grinchmas™ Who-liday Spectacular",
-    "start": "2026-12-10T18:30-05:00"
-   }
-  ],
+  "islands_of_adventure": [],
   "magic_kingdom": [
    {
     "end": "2026-12-10T17:30-05:00",
@@ -2411,5 +2404,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-10T18:15-05:00"
+ "updated": "2026-12-10T18:30-05:00"
 }
