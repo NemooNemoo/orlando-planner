@@ -3188,12 +3188,6 @@
     "start": "2026-12-11T10:00-05:00"
    },
    {
-    "end": "2026-12-11T10:00-05:00",
-    "id": "1cf7e8a5-6611-44a9-acf1-fbff7a835056",
-    "name": "Universal Horror Make-Up Show featuring Blumhouse",
-    "start": "2026-12-11T10:00-05:00"
-   },
-   {
     "end": "2026-12-11T10:10-05:00",
     "id": "bf89766b-1d19-428f-9e68-71e12f25287b",
     "name": "Marilyn and the Diamond Bellas",
@@ -4122,5 +4116,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-11T09:15-05:00"
+ "updated": "2026-12-11T09:31-05:00"
 }
