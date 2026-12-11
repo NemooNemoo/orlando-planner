@@ -1465,12 +1465,6 @@
   "epic_universe": [
    {
     "end": "2026-12-11T14:30-05:00",
-    "id": "9c409ec9-a805-456c-96fc-d867cc5bc81b",
-    "name": "Le Cirque Arcanus™",
-    "start": "2026-12-11T14:30-05:00"
-   },
-   {
-    "end": "2026-12-11T14:30-05:00",
     "id": "e3dd1ecd-f674-4aa7-83d9-9c7b4a8c886d",
     "name": "The Untrainable Dragon",
     "start": "2026-12-11T14:30-05:00"
@@ -2732,18 +2726,6 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2026-12-11T14:20-05:00",
-    "id": "41d282f8-2015-4caa-9591-9faa948e263e",
-    "name": "Beat Builders",
-    "start": "2026-12-11T14:20-05:00"
-   },
-   {
-    "end": "2026-12-11T14:25-05:00",
-    "id": "14af192d-dfce-4bdb-bf5c-1c1957499a6a",
-    "name": "Meet SpongeBob SquarePants and Friends",
-    "start": "2026-12-11T14:25-05:00"
-   },
-   {
     "end": "2026-12-11T14:30-05:00",
     "id": "a54b961b-06d3-492c-88b5-201cb32399c2",
     "name": "DreamWorks Character Zone",
@@ -3138,5 +3120,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-11T14:15-05:00"
+ "updated": "2026-12-11T14:30-05:00"
 }
