@@ -1524,12 +1524,6 @@
   ],
   "epic_universe": [
    {
-    "end": "2026-12-12T09:00-05:00",
-    "id": "4cd6ac88-3945-49bb-ad20-2ce04a3f9628",
-    "name": "Meet Mario and Luigi",
-    "start": "2026-12-12T09:00-05:00"
-   },
-   {
     "end": "2026-12-12T10:00-05:00",
     "id": "4cd6ac88-3945-49bb-ad20-2ce04a3f9628",
     "name": "Meet Mario and Luigi",
@@ -3927,6 +3921,12 @@
    },
    {
     "end": "2026-12-12T15:00-05:00",
+    "id": "2436bad1-f319-44d5-98ac-a283b81956c6",
+    "name": "The Bourne Stuntacular",
+    "start": "2026-12-12T15:00-05:00"
+   },
+   {
+    "end": "2026-12-12T15:00-05:00",
     "id": "fa701040-b46a-4291-afb9-b8dc2c8e9a16",
     "name": "¡Vamos! – Báilalo",
     "start": "2026-12-12T15:00-05:00"
@@ -4158,5 +4158,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-12T08:01-05:00"
+ "updated": "2026-12-12T08:15-05:00"
 }
