@@ -3188,6 +3188,12 @@
     "start": "2026-12-12T09:00-05:00"
    },
    {
+    "end": "2026-12-12T09:00-05:00",
+    "id": "17dd3a01-3127-4e22-8d73-35680fa8b034",
+    "name": "Illumination Theater",
+    "start": "2026-12-12T09:00-05:00"
+   },
+   {
     "end": "2026-12-12T09:15-05:00",
     "id": "14af192d-dfce-4bdb-bf5c-1c1957499a6a",
     "name": "Meet SpongeBob SquarePants and Friends",
@@ -4152,5 +4158,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-12T07:01-05:00"
+ "updated": "2026-12-12T07:15-05:00"
 }
