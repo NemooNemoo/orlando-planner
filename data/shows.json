@@ -2948,12 +2948,6 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2026-12-12T12:20-05:00",
-    "id": "2f4690b4-72b0-4845-bcce-9e735397d60b",
-    "name": "The Blues Brothers® Show",
-    "start": "2026-12-12T12:20-05:00"
-   },
-   {
     "end": "2026-12-12T12:30-05:00",
     "id": "1524b67b-4984-4a80-9d9f-753b8482c6f0",
     "name": "Celestina Warbeck and the Banshees",
@@ -3564,5 +3558,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-12T12:15-05:00"
+ "updated": "2026-12-12T12:25-05:00"
 }
