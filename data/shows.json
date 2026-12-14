@@ -1436,12 +1436,6 @@
   ],
   "hollywood_studios": [
    {
-    "end": "2026-12-14T00:15-05:00",
-    "id": "078e80f0-8569-45c9-a324-a767ef46ea98",
-    "name": "Glisten! at Disney Jollywood Nights",
-    "start": "2026-12-14T00:15-05:00"
-   },
-   {
     "end": "2026-12-14T09:00-05:00",
     "id": "d91a0e9a-8652-4036-822f-e7b12b381273",
     "name": "For the First Time in Forever: A Frozen Sing-Along Celebration",
@@ -2006,12 +2000,6 @@
     "start": "2026-12-14T19:30-05:00"
    },
    {
-    "end": "2026-12-14T20:05-05:00",
-    "id": "078e80f0-8569-45c9-a324-a767ef46ea98",
-    "name": "Glisten! at Disney Jollywood Nights",
-    "start": "2026-12-14T20:05-05:00"
-   },
-   {
     "end": "2026-12-14T20:15-05:00",
     "id": "f13be6e2-40fd-46d2-895f-eef97bf65d3b",
     "name": "Disney Holidays in Hollywood at Disney Jollywood Nights",
@@ -2022,12 +2010,6 @@
     "id": "50b2b97f-415d-447f-9198-cebf57755858",
     "name": "What’s This? Tim Burton’s The Nightmare Before Christmas Sing-Along at Disney Jollywood Nights",
     "start": "2026-12-14T20:30-05:00"
-   },
-   {
-    "end": "2026-12-14T21:05-05:00",
-    "id": "078e80f0-8569-45c9-a324-a767ef46ea98",
-    "name": "Glisten! at Disney Jollywood Nights",
-    "start": "2026-12-14T21:05-05:00"
    },
    {
     "end": "2026-12-14T21:15-05:00",
@@ -2048,12 +2030,6 @@
     "start": "2026-12-14T22:00-05:00"
    },
    {
-    "end": "2026-12-14T22:30-05:00",
-    "id": "078e80f0-8569-45c9-a324-a767ef46ea98",
-    "name": "Glisten! at Disney Jollywood Nights",
-    "start": "2026-12-14T22:30-05:00"
-   },
-   {
     "end": "2026-12-15T00:30-05:00",
     "id": "71da34dd-a27e-4db5-aef3-f880ef939f98",
     "name": "Pixar Disco at Disney Jollywood Nights",
@@ -2064,12 +2040,6 @@
     "id": "f13be6e2-40fd-46d2-895f-eef97bf65d3b",
     "name": "Disney Holidays in Hollywood at Disney Jollywood Nights",
     "start": "2026-12-14T23:00-05:00"
-   },
-   {
-    "end": "2026-12-14T23:15-05:00",
-    "id": "078e80f0-8569-45c9-a324-a767ef46ea98",
-    "name": "Glisten! at Disney Jollywood Nights",
-    "start": "2026-12-14T23:15-05:00"
    },
    {
     "end": "2026-12-14T23:30-05:00",
@@ -2291,5 +2261,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-14T17:45-05:00"
+ "updated": "2026-12-14T18:01-05:00"
 }
