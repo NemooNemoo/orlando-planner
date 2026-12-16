@@ -532,6 +532,12 @@
     "start": "2026-12-16T09:00-05:00"
    },
    {
+    "end": "2026-12-16T18:30-05:00",
+    "id": "33bd3bad-6803-4c5e-97ac-f7e31261a604",
+    "name": "Meet Anna and Elsa at Royal Sommerhus",
+    "start": "2026-12-16T09:15-05:00"
+   },
+   {
     "end": "2026-12-16T09:30-05:00",
     "id": "3beaa9a5-6404-4446-bfd1-e0d0eea65e85",
     "name": "JAMMitors",
@@ -1844,12 +1850,6 @@
     "start": "2026-12-16T09:30-05:00"
    },
    {
-    "end": "2026-12-16T09:30-05:00",
-    "id": "0e7426d1-7406-4e7c-9da6-ac6c126211c6",
-    "name": "Meet Joy at Pixar Plaza",
-    "start": "2026-12-16T09:30-05:00"
-   },
-   {
     "end": "2026-12-16T10:00-05:00",
     "id": "bc2c2ffe-3cf0-4e75-a408-bf5e86515c4c",
     "name": "Green Army Drum Corps",
@@ -1889,12 +1889,6 @@
     "end": "2026-12-16T10:30-05:00",
     "id": "d07a17c2-7720-4db7-b12a-a68ecdb51108",
     "name": "Hollygroove Swingin’",
-    "start": "2026-12-16T10:30-05:00"
-   },
-   {
-    "end": "2026-12-16T10:30-05:00",
-    "id": "0e7426d1-7406-4e7c-9da6-ac6c126211c6",
-    "name": "Meet Joy at Pixar Plaza",
     "start": "2026-12-16T10:30-05:00"
    },
    {
@@ -1964,12 +1958,6 @@
     "start": "2026-12-16T11:30-05:00"
    },
    {
-    "end": "2026-12-16T11:30-05:00",
-    "id": "0e7426d1-7406-4e7c-9da6-ac6c126211c6",
-    "name": "Meet Joy at Pixar Plaza",
-    "start": "2026-12-16T11:30-05:00"
-   },
-   {
     "end": "2026-12-16T11:45-05:00",
     "id": "a7763ca6-bca3-4e78-b75c-22886aa06bec",
     "name": "The Little Mermaid – A Musical Adventure",
@@ -2033,12 +2021,6 @@
     "end": "2026-12-16T12:30-05:00",
     "id": "d07a17c2-7720-4db7-b12a-a68ecdb51108",
     "name": "Hollygroove Swingin’",
-    "start": "2026-12-16T12:30-05:00"
-   },
-   {
-    "end": "2026-12-16T12:30-05:00",
-    "id": "0e7426d1-7406-4e7c-9da6-ac6c126211c6",
-    "name": "Meet Joy at Pixar Plaza",
     "start": "2026-12-16T12:30-05:00"
    },
    {
@@ -4032,5 +4014,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-16T09:15-05:00"
+ "updated": "2026-12-16T09:31-05:00"
 }
