@@ -3182,12 +3182,6 @@
     "start": "2026-12-17T10:40-05:00"
    },
    {
-    "end": "2026-12-17T10:45-05:00",
-    "id": "14af192d-dfce-4bdb-bf5c-1c1957499a6a",
-    "name": "Meet SpongeBob SquarePants and Friends",
-    "start": "2026-12-17T10:45-05:00"
-   },
-   {
     "end": "2026-12-17T10:50-05:00",
     "id": "a492aa01-6f29-43f0-9aec-8adcb8da4674",
     "name": "Meet The TRANSFORMERS™",
@@ -4056,5 +4050,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-17T08:45-05:00"
+ "updated": "2026-12-17T09:01-05:00"
 }
