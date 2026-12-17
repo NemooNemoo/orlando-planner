@@ -605,12 +605,6 @@
    },
    {
     "end": "2026-12-17T11:15-05:00",
-    "id": "7b79e739-c540-4ea5-a4c8-f8d8bac5719b",
-    "name": "Meet the Legendary Warrior in China",
-    "start": "2026-12-17T11:15-05:00"
-   },
-   {
-    "end": "2026-12-17T11:15-05:00",
     "id": "83fed9d1-c25f-497c-ab8e-21e4dd7ce655",
     "name": "Sergio",
     "start": "2026-12-17T11:15-05:00"
@@ -746,12 +740,6 @@
     "id": "c5f6c7e4-d5cd-4d71-8e02-57d8bb43b3ba",
     "name": "Voices of Liberty - Voices of the Season",
     "start": "2026-12-17T12:15-05:00"
-   },
-   {
-    "end": "2026-12-17T12:25-05:00",
-    "id": "7b79e739-c540-4ea5-a4c8-f8d8bac5719b",
-    "name": "Meet the Legendary Warrior in China",
-    "start": "2026-12-17T12:25-05:00"
    },
    {
     "end": "2026-12-17T12:30-05:00",
@@ -988,12 +976,6 @@
     "start": "2026-12-17T14:20-05:00"
    },
    {
-    "end": "2026-12-17T14:20-05:00",
-    "id": "7b79e739-c540-4ea5-a4c8-f8d8bac5719b",
-    "name": "Meet the Legendary Warrior in China",
-    "start": "2026-12-17T14:20-05:00"
-   },
-   {
     "end": "2026-12-17T14:30-05:00",
     "id": "016df02f-6a75-4ca3-88b1-b2cd2d4f200b",
     "name": "See Santa Claus in Communicore Hall",
@@ -1135,12 +1117,6 @@
     "end": "2026-12-17T15:30-05:00",
     "id": "59077748-411e-432e-bb9b-4b77942e5a50",
     "name": "Italy Pavilion – La Befana",
-    "start": "2026-12-17T15:30-05:00"
-   },
-   {
-    "end": "2026-12-17T15:30-05:00",
-    "id": "7b79e739-c540-4ea5-a4c8-f8d8bac5719b",
-    "name": "Meet the Legendary Warrior in China",
     "start": "2026-12-17T15:30-05:00"
    },
    {
@@ -4086,5 +4062,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-17T07:45-05:00"
+ "updated": "2026-12-17T08:01-05:00"
 }
