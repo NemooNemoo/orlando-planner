@@ -1626,10 +1626,10 @@
     "start": "2026-12-18T13:40-05:00"
    },
    {
-    "end": "2026-12-18T13:45-05:00",
+    "end": "2026-12-18T13:40-05:00",
     "id": "e3dd1ecd-f674-4aa7-83d9-9c7b4a8c886d",
     "name": "The Untrainable Dragon",
-    "start": "2026-12-18T13:45-05:00"
+    "start": "2026-12-18T13:40-05:00"
    },
    {
     "end": "2026-12-18T13:50-05:00",
@@ -1680,15 +1680,15 @@
     "start": "2026-12-18T15:15-05:00"
    },
    {
-    "end": "2026-12-18T15:50-05:00",
-    "id": "4cd6ac88-3945-49bb-ad20-2ce04a3f9628",
-    "name": "Meet Mario and Luigi",
-    "start": "2026-12-18T15:50-05:00"
+    "end": "2026-12-18T15:40-05:00",
+    "id": "e3dd1ecd-f674-4aa7-83d9-9c7b4a8c886d",
+    "name": "The Untrainable Dragon",
+    "start": "2026-12-18T15:40-05:00"
    },
    {
     "end": "2026-12-18T15:50-05:00",
-    "id": "e3dd1ecd-f674-4aa7-83d9-9c7b4a8c886d",
-    "name": "The Untrainable Dragon",
+    "id": "4cd6ac88-3945-49bb-ad20-2ce04a3f9628",
+    "name": "Meet Mario and Luigi",
     "start": "2026-12-18T15:50-05:00"
    },
    {
@@ -1710,10 +1710,10 @@
     "start": "2026-12-18T16:00-05:00"
    },
    {
-    "end": "2026-12-18T16:35-05:00",
+    "end": "2026-12-18T16:30-05:00",
     "id": "e3dd1ecd-f674-4aa7-83d9-9c7b4a8c886d",
     "name": "The Untrainable Dragon",
-    "start": "2026-12-18T16:35-05:00"
+    "start": "2026-12-18T16:30-05:00"
    },
    {
     "end": "2026-12-18T16:45-05:00",
@@ -4164,5 +4164,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-18T08:01-05:00"
+ "updated": "2026-12-18T08:15-05:00"
 }
