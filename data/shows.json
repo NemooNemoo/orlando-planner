@@ -2888,30 +2888,6 @@
     "id": "6b75fcf4-ba04-4363-984a-4be8c9afb299",
     "name": "The Grinchmas™ Who-liday Spectacular",
     "start": "2026-12-18T18:30-05:00"
-   },
-   {
-    "end": "2026-12-18T21:00-05:00",
-    "id": "2e025f01-a951-4499-b847-07893398b2c1",
-    "name": "The Magic of Christmas at Hogwarts™ Castle",
-    "start": "2026-12-18T21:00-05:00"
-   },
-   {
-    "end": "2026-12-18T21:45-05:00",
-    "id": "2e025f01-a951-4499-b847-07893398b2c1",
-    "name": "The Magic of Christmas at Hogwarts™ Castle",
-    "start": "2026-12-18T21:45-05:00"
-   },
-   {
-    "end": "2026-12-18T22:15-05:00",
-    "id": "2e025f01-a951-4499-b847-07893398b2c1",
-    "name": "The Magic of Christmas at Hogwarts™ Castle",
-    "start": "2026-12-18T22:15-05:00"
-   },
-   {
-    "end": "2026-12-18T22:45-05:00",
-    "id": "2e025f01-a951-4499-b847-07893398b2c1",
-    "name": "The Magic of Christmas at Hogwarts™ Castle",
-    "start": "2026-12-18T22:45-05:00"
    }
   ],
   "magic_kingdom": [
@@ -4188,5 +4164,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-18T07:15-05:00"
+ "updated": "2026-12-18T07:31-05:00"
 }
