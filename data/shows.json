@@ -707,12 +707,6 @@
    },
    {
     "end": "2026-12-19T11:45-05:00",
-    "id": "f8dfc8f9-09e8-4b8c-b478-ee0d926eb76a",
-    "name": "United Kingdom Pavilion – Father Christmas",
-    "start": "2026-12-19T11:45-05:00"
-   },
-   {
-    "end": "2026-12-19T11:45-05:00",
     "id": "fd8afd63-0cb5-4f77-b47b-fb277f12d9f8",
     "name": "¡Celebración Encanto!",
     "start": "2026-12-19T11:45-05:00"
@@ -796,12 +790,6 @@
     "start": "2026-12-19T12:30-05:00"
    },
    {
-    "end": "2026-12-19T12:30-05:00",
-    "id": "f8dfc8f9-09e8-4b8c-b478-ee0d926eb76a",
-    "name": "United Kingdom Pavilion – Father Christmas",
-    "start": "2026-12-19T12:30-05:00"
-   },
-   {
     "end": "2026-12-19T12:40-05:00",
     "id": "8e1a9a60-9311-4f79-b6a8-1b5172e4f7c9",
     "name": "Entertainment at Germany Gazebo",
@@ -866,12 +854,6 @@
     "id": "c5f6c7e4-d5cd-4d71-8e02-57d8bb43b3ba",
     "name": "Voices of Liberty - Voices of the Season",
     "start": "2026-12-19T13:00-05:00"
-   },
-   {
-    "end": "2026-12-19T13:20-05:00",
-    "id": "f8dfc8f9-09e8-4b8c-b478-ee0d926eb76a",
-    "name": "United Kingdom Pavilion – Father Christmas",
-    "start": "2026-12-19T13:20-05:00"
    },
    {
     "end": "2026-12-19T13:25-05:00",
@@ -968,12 +950,6 @@
     "id": "99087d9a-4380-4ab6-b088-20816e233c6f",
     "name": "Meet Asha Near World Showcase Plaza",
     "start": "2026-12-19T14:00-05:00"
-   },
-   {
-    "end": "2026-12-19T14:05-05:00",
-    "id": "f8dfc8f9-09e8-4b8c-b478-ee0d926eb76a",
-    "name": "United Kingdom Pavilion – Father Christmas",
-    "start": "2026-12-19T14:05-05:00"
    },
    {
     "end": "2026-12-19T14:10-05:00",
@@ -1198,12 +1174,6 @@
     "start": "2026-12-19T15:45-05:00"
    },
    {
-    "end": "2026-12-19T15:50-05:00",
-    "id": "f8dfc8f9-09e8-4b8c-b478-ee0d926eb76a",
-    "name": "United Kingdom Pavilion – Father Christmas",
-    "start": "2026-12-19T15:50-05:00"
-   },
-   {
     "end": "2026-12-19T15:55-05:00",
     "id": "8e1a9a60-9311-4f79-b6a8-1b5172e4f7c9",
     "name": "Entertainment at Germany Gazebo",
@@ -1294,12 +1264,6 @@
     "start": "2026-12-19T16:45-05:00"
    },
    {
-    "end": "2026-12-19T16:45-05:00",
-    "id": "f8dfc8f9-09e8-4b8c-b478-ee0d926eb76a",
-    "name": "United Kingdom Pavilion – Father Christmas",
-    "start": "2026-12-19T16:45-05:00"
-   },
-   {
     "end": "2026-12-19T16:55-05:00",
     "id": "67b07a13-cfdf-45b0-a464-8e315a31312c",
     "name": "Norway Pavilion – A Mischievous Magical Barn Santa",
@@ -1357,12 +1321,6 @@
     "end": "2026-12-19T17:35-05:00",
     "id": "6e70f3fb-faab-41b1-8d26-b85d1c5cfa26",
     "name": "Entertainment at Canada Mill Stage",
-    "start": "2026-12-19T17:35-05:00"
-   },
-   {
-    "end": "2026-12-19T17:35-05:00",
-    "id": "f8dfc8f9-09e8-4b8c-b478-ee0d926eb76a",
-    "name": "United Kingdom Pavilion – Father Christmas",
     "start": "2026-12-19T17:35-05:00"
    },
    {
@@ -1429,12 +1387,6 @@
     "end": "2026-12-19T18:30-05:00",
     "id": "67b07a13-cfdf-45b0-a464-8e315a31312c",
     "name": "Norway Pavilion – A Mischievous Magical Barn Santa",
-    "start": "2026-12-19T18:30-05:00"
-   },
-   {
-    "end": "2026-12-19T18:30-05:00",
-    "id": "f8dfc8f9-09e8-4b8c-b478-ee0d926eb76a",
-    "name": "United Kingdom Pavilion – Father Christmas",
     "start": "2026-12-19T18:30-05:00"
    },
    {
@@ -4236,5 +4188,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-19T09:01-05:00"
+ "updated": "2026-12-19T09:15-05:00"
 }
