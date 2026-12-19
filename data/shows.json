@@ -1856,12 +1856,6 @@
     "start": "2026-12-19T10:00-05:00"
    },
    {
-    "end": "2026-12-19T10:15-05:00",
-    "id": "1bbce25c-36eb-4d16-9216-4a1bbd46932b",
-    "name": "Disney Jr. Mickey Mouse Clubhouse Live!",
-    "start": "2026-12-19T10:15-05:00"
-   },
-   {
     "end": "2026-12-19T10:30-05:00",
     "id": "69cb35f2-c58e-4b44-88c9-ea0cc720e075",
     "name": "Disney Villains: Unfairly Ever After",
@@ -4188,5 +4182,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-19T09:31-05:00"
+ "updated": "2026-12-19T09:44-05:00"
 }
