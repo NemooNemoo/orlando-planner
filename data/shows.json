@@ -1512,12 +1512,6 @@
   ],
   "epic_universe": [
    {
-    "end": "2026-12-19T10:00-05:00",
-    "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
-    "name": "Meet Princess Peach",
-    "start": "2026-12-19T10:00-05:00"
-   },
-   {
     "end": "2026-12-19T10:20-05:00",
     "id": "4cd6ac88-3945-49bb-ad20-2ce04a3f9628",
     "name": "Meet Mario and Luigi",
@@ -1534,12 +1528,6 @@
     "id": "51dbb526-42a7-4965-a921-d37294a39619",
     "name": "Meet Captain Cacao",
     "start": "2026-12-19T10:30-05:00"
-   },
-   {
-    "end": "2026-12-19T11:00-05:00",
-    "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
-    "name": "Meet Princess Peach",
-    "start": "2026-12-19T11:00-05:00"
    },
    {
     "end": "2026-12-19T11:10-05:00",
@@ -1560,16 +1548,16 @@
     "start": "2026-12-19T11:20-05:00"
    },
    {
+    "end": "2026-12-19T11:20-05:00",
+    "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
+    "name": "Meet Princess Peach",
+    "start": "2026-12-19T11:20-05:00"
+   },
+   {
     "end": "2026-12-19T11:30-05:00",
     "id": "51dbb526-42a7-4965-a921-d37294a39619",
     "name": "Meet Captain Cacao",
     "start": "2026-12-19T11:30-05:00"
-   },
-   {
-    "end": "2026-12-19T12:00-05:00",
-    "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
-    "name": "Meet Princess Peach",
-    "start": "2026-12-19T12:00-05:00"
    },
    {
     "end": "2026-12-19T12:00-05:00",
@@ -1587,6 +1575,12 @@
     "end": "2026-12-19T12:20-05:00",
     "id": "4cd6ac88-3945-49bb-ad20-2ce04a3f9628",
     "name": "Meet Mario and Luigi",
+    "start": "2026-12-19T12:20-05:00"
+   },
+   {
+    "end": "2026-12-19T12:20-05:00",
+    "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
+    "name": "Meet Princess Peach",
     "start": "2026-12-19T12:20-05:00"
    },
    {
@@ -1608,15 +1602,15 @@
     "start": "2026-12-19T12:55-05:00"
    },
    {
-    "end": "2026-12-19T13:00-05:00",
-    "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
-    "name": "Meet Princess Peach",
-    "start": "2026-12-19T13:00-05:00"
-   },
-   {
     "end": "2026-12-19T13:20-05:00",
     "id": "4cd6ac88-3945-49bb-ad20-2ce04a3f9628",
     "name": "Meet Mario and Luigi",
+    "start": "2026-12-19T13:20-05:00"
+   },
+   {
+    "end": "2026-12-19T13:20-05:00",
+    "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
+    "name": "Meet Princess Peach",
     "start": "2026-12-19T13:20-05:00"
    },
    {
@@ -1632,12 +1626,6 @@
     "start": "2026-12-19T13:40-05:00"
    },
    {
-    "end": "2026-12-19T13:50-05:00",
-    "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
-    "name": "Meet Princess Peach",
-    "start": "2026-12-19T13:50-05:00"
-   },
-   {
     "end": "2026-12-19T14:00-05:00",
     "id": "51dbb526-42a7-4965-a921-d37294a39619",
     "name": "Meet Captain Cacao",
@@ -1647,6 +1635,12 @@
     "end": "2026-12-19T14:20-05:00",
     "id": "4cd6ac88-3945-49bb-ad20-2ce04a3f9628",
     "name": "Meet Mario and Luigi",
+    "start": "2026-12-19T14:20-05:00"
+   },
+   {
+    "end": "2026-12-19T14:20-05:00",
+    "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
+    "name": "Meet Princess Peach",
     "start": "2026-12-19T14:20-05:00"
    },
    {
@@ -1660,12 +1654,6 @@
     "id": "e3dd1ecd-f674-4aa7-83d9-9c7b4a8c886d",
     "name": "The Untrainable Dragon",
     "start": "2026-12-19T14:30-05:00"
-   },
-   {
-    "end": "2026-12-19T14:50-05:00",
-    "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
-    "name": "Meet Princess Peach",
-    "start": "2026-12-19T14:50-05:00"
    },
    {
     "end": "2026-12-19T15:00-05:00",
@@ -1686,16 +1674,16 @@
     "start": "2026-12-19T15:20-05:00"
    },
    {
+    "end": "2026-12-19T15:20-05:00",
+    "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
+    "name": "Meet Princess Peach",
+    "start": "2026-12-19T15:20-05:00"
+   },
+   {
     "end": "2026-12-19T15:40-05:00",
     "id": "e3dd1ecd-f674-4aa7-83d9-9c7b4a8c886d",
     "name": "The Untrainable Dragon",
     "start": "2026-12-19T15:40-05:00"
-   },
-   {
-    "end": "2026-12-19T15:50-05:00",
-    "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
-    "name": "Meet Princess Peach",
-    "start": "2026-12-19T15:50-05:00"
    },
    {
     "end": "2026-12-19T16:00-05:00",
@@ -1716,6 +1704,12 @@
     "start": "2026-12-19T16:20-05:00"
    },
    {
+    "end": "2026-12-19T16:20-05:00",
+    "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
+    "name": "Meet Princess Peach",
+    "start": "2026-12-19T16:20-05:00"
+   },
+   {
     "end": "2026-12-19T16:30-05:00",
     "id": "e3dd1ecd-f674-4aa7-83d9-9c7b4a8c886d",
     "name": "The Untrainable Dragon",
@@ -1728,15 +1722,15 @@
     "start": "2026-12-19T16:45-05:00"
    },
    {
-    "end": "2026-12-19T16:50-05:00",
-    "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
-    "name": "Meet Princess Peach",
-    "start": "2026-12-19T16:50-05:00"
-   },
-   {
     "end": "2026-12-19T17:20-05:00",
     "id": "4cd6ac88-3945-49bb-ad20-2ce04a3f9628",
     "name": "Meet Mario and Luigi",
+    "start": "2026-12-19T17:20-05:00"
+   },
+   {
+    "end": "2026-12-19T17:20-05:00",
+    "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
+    "name": "Meet Princess Peach",
     "start": "2026-12-19T17:20-05:00"
    },
    {
@@ -1750,12 +1744,6 @@
     "id": "9c409ec9-a805-456c-96fc-d867cc5bc81b",
     "name": "Le Cirque Arcanus™",
     "start": "2026-12-19T17:30-05:00"
-   },
-   {
-    "end": "2026-12-19T17:40-05:00",
-    "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
-    "name": "Meet Princess Peach",
-    "start": "2026-12-19T17:40-05:00"
    },
    {
     "end": "2026-12-19T18:10-05:00",
@@ -1776,10 +1764,10 @@
     "start": "2026-12-19T18:20-05:00"
    },
    {
-    "end": "2026-12-19T18:40-05:00",
+    "end": "2026-12-19T18:20-05:00",
     "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
     "name": "Meet Princess Peach",
-    "start": "2026-12-19T18:40-05:00"
+    "start": "2026-12-19T18:20-05:00"
    },
    {
     "end": "2026-12-19T19:00-05:00",
@@ -1800,22 +1788,10 @@
     "start": "2026-12-19T19:20-05:00"
    },
    {
-    "end": "2026-12-19T19:40-05:00",
-    "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
-    "name": "Meet Princess Peach",
-    "start": "2026-12-19T19:40-05:00"
-   },
-   {
     "end": "2026-12-19T20:20-05:00",
     "id": "4cd6ac88-3945-49bb-ad20-2ce04a3f9628",
     "name": "Meet Mario and Luigi",
     "start": "2026-12-19T20:20-05:00"
-   },
-   {
-    "end": "2026-12-19T20:40-05:00",
-    "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
-    "name": "Meet Princess Peach",
-    "start": "2026-12-19T20:40-05:00"
    },
    {
     "end": "2026-12-19T21:20-05:00",
@@ -4236,5 +4212,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-19T08:15-05:00"
+ "updated": "2026-12-19T08:31-05:00"
 }
