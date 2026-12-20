@@ -1578,12 +1578,6 @@
   ],
   "epic_universe": [
    {
-    "end": "2026-12-20T18:40-05:00",
-    "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
-    "name": "Meet Princess Peach",
-    "start": "2026-12-20T18:40-05:00"
-   },
-   {
     "end": "2026-12-20T19:00-05:00",
     "id": "e3dd1ecd-f674-4aa7-83d9-9c7b4a8c886d",
     "name": "The Untrainable Dragon",
@@ -2522,12 +2516,6 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2026-12-20T18:30-05:00",
-    "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
-    "name": "The Tales of Beedle the Bard",
-    "start": "2026-12-20T18:30-05:00"
-   },
-   {
     "end": "2026-12-20T18:45-05:00",
     "id": "c85d936f-c5b7-490b-880b-6f0bf44ba557",
     "name": "DreamWorks Imagination Celebration",
@@ -2556,5 +2544,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-20T18:31-05:00"
+ "updated": "2026-12-20T18:42-05:00"
 }
