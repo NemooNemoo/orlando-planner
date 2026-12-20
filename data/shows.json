@@ -2762,24 +2762,6 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2026-12-20T15:10-05:00",
-    "id": "a54b961b-06d3-492c-88b5-201cb32399c2",
-    "name": "DreamWorks Character Zone",
-    "start": "2026-12-20T15:10-05:00"
-   },
-   {
-    "end": "2026-12-20T15:10-05:00",
-    "id": "17dd3a01-3127-4e22-8d73-35680fa8b034",
-    "name": "Illumination Theater",
-    "start": "2026-12-20T15:10-05:00"
-   },
-   {
-    "end": "2026-12-20T15:10-05:00",
-    "id": "333c6657-2a9f-4423-a7a2-bf0230bf669a",
-    "name": "Shrek’s Swamp Meet",
-    "start": "2026-12-20T15:10-05:00"
-   },
-   {
     "end": "2026-12-20T15:15-05:00",
     "id": "1cf7e8a5-6611-44a9-acf1-fbff7a835056",
     "name": "Universal Horror Make-Up Show featuring Blumhouse",
@@ -3084,5 +3066,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-20T15:10-05:00"
+ "updated": "2026-12-20T15:15-05:00"
 }
