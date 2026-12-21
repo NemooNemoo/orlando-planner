@@ -1602,12 +1602,6 @@
     "start": "2026-12-21T15:50-05:00"
    },
    {
-    "end": "2026-12-21T15:55-05:00",
-    "id": "9c409ec9-a805-456c-96fc-d867cc5bc81b",
-    "name": "Le Cirque Arcanus™",
-    "start": "2026-12-21T15:55-05:00"
-   },
-   {
     "end": "2026-12-21T16:00-05:00",
     "id": "51dbb526-42a7-4965-a921-d37294a39619",
     "name": "Meet Captain Cacao",
@@ -2344,18 +2338,6 @@
   ],
   "islands_of_adventure": [
    {
-    "end": "2026-12-21T15:30-05:00",
-    "id": "97b25fe9-eb81-46bd-b57f-8b2fbbe85249",
-    "name": "Frog Choir",
-    "start": "2026-12-21T15:30-05:00"
-   },
-   {
-    "end": "2026-12-21T15:40-05:00",
-    "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
-    "name": "Raptor Encounter",
-    "start": "2026-12-21T15:40-05:00"
-   },
-   {
     "end": "2026-12-21T15:45-05:00",
     "id": "ea72aa9c-3d89-4593-9fe8-ff25c88289a8",
     "name": "Classic Comic Book Characters",
@@ -2690,54 +2672,6 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2026-12-21T15:30-05:00",
-    "id": "1524b67b-4984-4a80-9d9f-753b8482c6f0",
-    "name": "Celestina Warbeck and the Banshees",
-    "start": "2026-12-21T15:30-05:00"
-   },
-   {
-    "end": "2026-12-21T15:30-05:00",
-    "id": "a54b961b-06d3-492c-88b5-201cb32399c2",
-    "name": "DreamWorks Character Zone",
-    "start": "2026-12-21T15:30-05:00"
-   },
-   {
-    "end": "2026-12-21T15:30-05:00",
-    "id": "17dd3a01-3127-4e22-8d73-35680fa8b034",
-    "name": "Illumination Theater",
-    "start": "2026-12-21T15:30-05:00"
-   },
-   {
-    "end": "2026-12-21T15:30-05:00",
-    "id": "333c6657-2a9f-4423-a7a2-bf0230bf669a",
-    "name": "Shrek’s Swamp Meet",
-    "start": "2026-12-21T15:30-05:00"
-   },
-   {
-    "end": "2026-12-21T15:35-05:00",
-    "id": "55222885-493c-4280-b295-6fd7c609f12d",
-    "name": "Hollywood Character Zone",
-    "start": "2026-12-21T15:35-05:00"
-   },
-   {
-    "end": "2026-12-21T15:40-05:00",
-    "id": "a54b961b-06d3-492c-88b5-201cb32399c2",
-    "name": "DreamWorks Character Zone",
-    "start": "2026-12-21T15:40-05:00"
-   },
-   {
-    "end": "2026-12-21T15:40-05:00",
-    "id": "bf89766b-1d19-428f-9e68-71e12f25287b",
-    "name": "Marilyn and the Diamond Bellas",
-    "start": "2026-12-21T15:40-05:00"
-   },
-   {
-    "end": "2026-12-21T15:40-05:00",
-    "id": "2f4690b4-72b0-4845-bcce-9e735397d60b",
-    "name": "The Blues Brothers® Show",
-    "start": "2026-12-21T15:40-05:00"
-   },
-   {
     "end": "2026-12-21T15:45-05:00",
     "id": "c85d936f-c5b7-490b-880b-6f0bf44ba557",
     "name": "DreamWorks Imagination Celebration",
@@ -2964,5 +2898,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-21T15:31-05:00"
+ "updated": "2026-12-21T15:45-05:00"
 }
