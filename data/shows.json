@@ -2506,12 +2506,6 @@
   ],
   "islands_of_adventure": [
    {
-    "end": "2026-12-22T10:15-05:00",
-    "id": "6b75fcf4-ba04-4363-984a-4be8c9afb299",
-    "name": "The Grinchmas™ Who-liday Spectacular",
-    "start": "2026-12-22T10:15-05:00"
-   },
-   {
     "end": "2026-12-22T10:30-05:00",
     "id": "ea72aa9c-3d89-4593-9fe8-ff25c88289a8",
     "name": "Classic Comic Book Characters",
@@ -3265,18 +3259,6 @@
    }
   ],
   "universal_studios_florida": [
-   {
-    "end": "2026-12-22T10:05-05:00",
-    "id": "9a91e867-461f-45b2-ac4d-cd21176a2643",
-    "name": "Earl the Squirrel Meet & Greet",
-    "start": "2026-12-22T10:05-05:00"
-   },
-   {
-    "end": "2026-12-22T10:10-05:00",
-    "id": "bf89766b-1d19-428f-9e68-71e12f25287b",
-    "name": "Marilyn and the Diamond Bellas",
-    "start": "2026-12-22T10:10-05:00"
-   },
    {
     "end": "2026-12-22T10:15-05:00",
     "id": "14af192d-dfce-4bdb-bf5c-1c1957499a6a",
@@ -4206,5 +4188,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-22T10:01-05:00"
+ "updated": "2026-12-22T10:15-05:00"
 }
