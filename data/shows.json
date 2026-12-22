@@ -3398,6 +3398,12 @@
     "start": "2026-12-22T10:00-05:00"
    },
    {
+    "end": "2026-12-22T10:00-05:00",
+    "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
+    "name": "The Tales of Beedle the Bard",
+    "start": "2026-12-22T10:00-05:00"
+   },
+   {
     "end": "2026-12-22T10:05-05:00",
     "id": "9a91e867-461f-45b2-ac4d-cd21176a2643",
     "name": "Earl the Squirrel Meet & Greet",
@@ -3509,6 +3515,12 @@
     "end": "2026-12-22T11:00-05:00",
     "id": "333c6657-2a9f-4423-a7a2-bf0230bf669a",
     "name": "Shrek’s Swamp Meet",
+    "start": "2026-12-22T11:00-05:00"
+   },
+   {
+    "end": "2026-12-22T11:00-05:00",
+    "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
+    "name": "The Tales of Beedle the Bard",
     "start": "2026-12-22T11:00-05:00"
    },
    {
@@ -3653,6 +3665,12 @@
     "end": "2026-12-22T12:00-05:00",
     "id": "2436bad1-f319-44d5-98ac-a283b81956c6",
     "name": "The Bourne Stuntacular",
+    "start": "2026-12-22T12:00-05:00"
+   },
+   {
+    "end": "2026-12-22T12:00-05:00",
+    "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
+    "name": "The Tales of Beedle the Bard",
     "start": "2026-12-22T12:00-05:00"
    },
    {
@@ -3818,6 +3836,12 @@
     "start": "2026-12-22T13:30-05:00"
    },
    {
+    "end": "2026-12-22T13:30-05:00",
+    "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
+    "name": "The Tales of Beedle the Bard",
+    "start": "2026-12-22T13:30-05:00"
+   },
+   {
     "end": "2026-12-22T13:35-05:00",
     "id": "55222885-493c-4280-b295-6fd7c609f12d",
     "name": "Hollywood Character Zone",
@@ -3891,12 +3915,6 @@
    },
    {
     "end": "2026-12-22T14:00-05:00",
-    "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
-    "name": "The Tales of Beedle the Bard",
-    "start": "2026-12-22T14:00-05:00"
-   },
-   {
-    "end": "2026-12-22T14:00-05:00",
     "id": "fa701040-b46a-4291-afb9-b8dc2c8e9a16",
     "name": "¡Vamos! – Báilalo",
     "start": "2026-12-22T14:00-05:00"
@@ -3959,6 +3977,12 @@
     "end": "2026-12-22T14:30-05:00",
     "id": "333c6657-2a9f-4423-a7a2-bf0230bf669a",
     "name": "Shrek’s Swamp Meet",
+    "start": "2026-12-22T14:30-05:00"
+   },
+   {
+    "end": "2026-12-22T14:30-05:00",
+    "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
+    "name": "The Tales of Beedle the Bard",
     "start": "2026-12-22T14:30-05:00"
    },
    {
@@ -4041,12 +4065,6 @@
    },
    {
     "end": "2026-12-22T15:00-05:00",
-    "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
-    "name": "The Tales of Beedle the Bard",
-    "start": "2026-12-22T15:00-05:00"
-   },
-   {
-    "end": "2026-12-22T15:00-05:00",
     "id": "fa701040-b46a-4291-afb9-b8dc2c8e9a16",
     "name": "¡Vamos! – Báilalo",
     "start": "2026-12-22T15:00-05:00"
@@ -4124,6 +4142,12 @@
     "start": "2026-12-22T15:30-05:00"
    },
    {
+    "end": "2026-12-22T15:30-05:00",
+    "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
+    "name": "The Tales of Beedle the Bard",
+    "start": "2026-12-22T15:30-05:00"
+   },
+   {
     "end": "2026-12-22T15:40-05:00",
     "id": "a54b961b-06d3-492c-88b5-201cb32399c2",
     "name": "DreamWorks Character Zone",
@@ -4175,12 +4199,6 @@
     "end": "2026-12-22T16:00-05:00",
     "id": "333c6657-2a9f-4423-a7a2-bf0230bf669a",
     "name": "Shrek’s Swamp Meet",
-    "start": "2026-12-22T16:00-05:00"
-   },
-   {
-    "end": "2026-12-22T16:00-05:00",
-    "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
-    "name": "The Tales of Beedle the Bard",
     "start": "2026-12-22T16:00-05:00"
    },
    {
@@ -4250,6 +4268,12 @@
     "start": "2026-12-22T17:00-05:00"
    },
    {
+    "end": "2026-12-22T17:00-05:00",
+    "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
+    "name": "The Tales of Beedle the Bard",
+    "start": "2026-12-22T17:00-05:00"
+   },
+   {
     "end": "2026-12-22T17:30-05:00",
     "id": "1524b67b-4984-4a80-9d9f-753b8482c6f0",
     "name": "Celestina Warbeck and the Banshees",
@@ -4259,12 +4283,6 @@
     "end": "2026-12-22T17:30-05:00",
     "id": "2436bad1-f319-44d5-98ac-a283b81956c6",
     "name": "The Bourne Stuntacular",
-    "start": "2026-12-22T17:30-05:00"
-   },
-   {
-    "end": "2026-12-22T17:30-05:00",
-    "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
-    "name": "The Tales of Beedle the Bard",
     "start": "2026-12-22T17:30-05:00"
    },
    {
@@ -4281,6 +4299,12 @@
    },
    {
     "end": "2026-12-22T18:00-05:00",
+    "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
+    "name": "The Tales of Beedle the Bard",
+    "start": "2026-12-22T18:00-05:00"
+   },
+   {
+    "end": "2026-12-22T18:00-05:00",
     "id": "1cf7e8a5-6611-44a9-acf1-fbff7a835056",
     "name": "Universal Horror Make-Up Show featuring Blumhouse",
     "start": "2026-12-22T18:00-05:00"
@@ -4289,12 +4313,6 @@
     "end": "2026-12-22T18:30-05:00",
     "id": "1524b67b-4984-4a80-9d9f-753b8482c6f0",
     "name": "Celestina Warbeck and the Banshees",
-    "start": "2026-12-22T18:30-05:00"
-   },
-   {
-    "end": "2026-12-22T18:30-05:00",
-    "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
-    "name": "The Tales of Beedle the Bard",
     "start": "2026-12-22T18:30-05:00"
    },
    {
@@ -4310,15 +4328,15 @@
     "start": "2026-12-22T18:45-05:00"
    },
    {
-    "end": "2026-12-22T19:30-05:00",
-    "id": "1524b67b-4984-4a80-9d9f-753b8482c6f0",
-    "name": "Celestina Warbeck and the Banshees",
-    "start": "2026-12-22T19:30-05:00"
+    "end": "2026-12-22T19:00-05:00",
+    "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
+    "name": "The Tales of Beedle the Bard",
+    "start": "2026-12-22T19:00-05:00"
    },
    {
     "end": "2026-12-22T19:30-05:00",
-    "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
-    "name": "The Tales of Beedle the Bard",
+    "id": "1524b67b-4984-4a80-9d9f-753b8482c6f0",
+    "name": "Celestina Warbeck and the Banshees",
     "start": "2026-12-22T19:30-05:00"
    },
    {
@@ -4332,5 +4350,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-22T08:15-05:00"
+ "updated": "2026-12-22T08:31-05:00"
 }
