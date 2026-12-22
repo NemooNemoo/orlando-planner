@@ -1560,12 +1560,6 @@
   ],
   "epic_universe": [
    {
-    "end": "2026-12-22T17:40-05:00",
-    "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
-    "name": "Meet Princess Peach",
-    "start": "2026-12-22T17:40-05:00"
-   },
-   {
     "end": "2026-12-22T18:10-05:00",
     "id": "e3dd1ecd-f674-4aa7-83d9-9c7b4a8c886d",
     "name": "The Untrainable Dragon",
@@ -2618,18 +2612,6 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2026-12-22T17:30-05:00",
-    "id": "1524b67b-4984-4a80-9d9f-753b8482c6f0",
-    "name": "Celestina Warbeck and the Banshees",
-    "start": "2026-12-22T17:30-05:00"
-   },
-   {
-    "end": "2026-12-22T17:30-05:00",
-    "id": "249e91e4-69ad-44c9-b9db-6db394996fb3",
-    "name": "Universal's Holiday Parade Featuring Macy's",
-    "start": "2026-12-22T17:30-05:00"
-   },
-   {
     "end": "2026-12-22T17:45-05:00",
     "id": "c85d936f-c5b7-490b-880b-6f0bf44ba557",
     "name": "DreamWorks Imagination Celebration",
@@ -2688,5 +2670,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-22T17:30-05:00"
+ "updated": "2026-12-22T17:45-05:00"
 }
