@@ -2507,17 +2507,10 @@
     "start": "2026-12-22T23:55-05:00"
    }
   ],
-  "universal_studios_florida": [
-   {
-    "end": "2026-12-22T21:00-05:00",
-    "id": "5c5dec98-962b-4808-ac6d-09feb283b771",
-    "name": "CineSational: A Symphonic Spectacular",
-    "start": "2026-12-22T21:00-05:00"
-   }
-  ],
+  "universal_studios_florida": [],
   "volcano_bay": []
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-22T21:01-05:00"
+ "updated": "2026-12-22T21:15-05:00"
 }
