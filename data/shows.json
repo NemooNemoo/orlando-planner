@@ -1776,12 +1776,6 @@
     "start": "2026-12-23T19:40-05:00"
    },
    {
-    "end": "2026-12-23T20:00-05:00",
-    "id": "a872883d-761b-4dda-a124-5dadcfa9e5ae",
-    "name": "Universal Celestial Goodnight",
-    "start": "2026-12-23T20:00-05:00"
-   },
-   {
     "end": "2026-12-23T20:20-05:00",
     "id": "4cd6ac88-3945-49bb-ad20-2ce04a3f9628",
     "name": "Meet Mario and Luigi",
@@ -1798,6 +1792,12 @@
     "id": "4cd6ac88-3945-49bb-ad20-2ce04a3f9628",
     "name": "Meet Mario and Luigi",
     "start": "2026-12-23T21:20-05:00"
+   },
+   {
+    "end": "2026-12-23T21:30-05:00",
+    "id": "a872883d-761b-4dda-a124-5dadcfa9e5ae",
+    "name": "Universal Celestial Goodnight",
+    "start": "2026-12-23T21:30-05:00"
    }
   ],
   "hollywood_studios": [
@@ -4224,5 +4224,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-23T08:45-05:00"
+ "updated": "2026-12-23T09:01-05:00"
 }
