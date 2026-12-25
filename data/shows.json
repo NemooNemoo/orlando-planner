@@ -521,12 +521,6 @@
    },
    {
     "end": "2026-12-25T10:45-05:00",
-    "id": "99087d9a-4380-4ab6-b088-20816e233c6f",
-    "name": "Meet Asha Near World Showcase Plaza",
-    "start": "2026-12-25T10:45-05:00"
-   },
-   {
-    "end": "2026-12-25T10:45-05:00",
     "id": "e9c1bff6-c9c1-4275-8f3d-44226f0fdfbb",
     "name": "Meet Princess Aurora in France",
     "start": "2026-12-25T10:45-05:00"
@@ -596,12 +590,6 @@
     "id": "fd8afd63-0cb5-4f77-b47b-fb277f12d9f8",
     "name": "¡Celebración Encanto!",
     "start": "2026-12-25T11:45-05:00"
-   },
-   {
-    "end": "2026-12-25T11:55-05:00",
-    "id": "99087d9a-4380-4ab6-b088-20816e233c6f",
-    "name": "Meet Asha Near World Showcase Plaza",
-    "start": "2026-12-25T11:55-05:00"
    },
    {
     "end": "2026-12-25T11:55-05:00",
@@ -889,12 +877,6 @@
     "end": "2026-12-25T15:00-05:00",
     "id": "e48629ab-939f-4fe0-9e6a-6ad29b8added",
     "name": "Command Performance",
-    "start": "2026-12-25T15:00-05:00"
-   },
-   {
-    "end": "2026-12-25T15:00-05:00",
-    "id": "99087d9a-4380-4ab6-b088-20816e233c6f",
-    "name": "Meet Asha Near World Showcase Plaza",
     "start": "2026-12-25T15:00-05:00"
    },
    {
@@ -3996,5 +3978,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-25T07:15-05:00"
+ "updated": "2026-12-25T07:31-05:00"
 }
