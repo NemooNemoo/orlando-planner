@@ -2882,12 +2882,6 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2026-12-25T10:10-05:00",
-    "id": "bf89766b-1d19-428f-9e68-71e12f25287b",
-    "name": "Marilyn and the Diamond Bellas",
-    "start": "2026-12-25T10:10-05:00"
-   },
-   {
     "end": "2026-12-25T10:15-05:00",
     "id": "14af192d-dfce-4bdb-bf5c-1c1957499a6a",
     "name": "Meet SpongeBob SquarePants and Friends",
@@ -3822,5 +3816,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-25T10:11-05:00"
+ "updated": "2026-12-25T10:15-05:00"
 }
