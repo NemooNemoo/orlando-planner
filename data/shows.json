@@ -1936,12 +1936,6 @@
   ],
   "islands_of_adventure": [
    {
-    "end": "2026-12-25T18:40-05:00",
-    "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
-    "name": "Raptor Encounter",
-    "start": "2026-12-25T18:40-05:00"
-   },
-   {
     "end": "2026-12-25T19:00-05:00",
     "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
     "name": "Raptor Encounter",
@@ -1992,7 +1986,7 @@
     "start": "2026-12-25T09:50-05:00"
    },
    {
-    "end": "2026-12-25T19:00-05:00",
+    "end": "2026-12-25T18:30-05:00",
     "id": "012a211b-4c91-451c-8a0e-5e3ab398eda8",
     "name": "Meet Ariel at Her Grotto",
     "start": "2026-12-25T10:00-05:00"
@@ -2186,12 +2180,6 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2026-12-25T18:30-05:00",
-    "id": "1524b67b-4984-4a80-9d9f-753b8482c6f0",
-    "name": "Celestina Warbeck and the Banshees",
-    "start": "2026-12-25T18:30-05:00"
-   },
-   {
     "end": "2026-12-25T18:45-05:00",
     "id": "c85d936f-c5b7-490b-880b-6f0bf44ba557",
     "name": "DreamWorks Imagination Celebration",
@@ -2226,5 +2214,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-25T18:30-05:00"
+ "updated": "2026-12-25T18:45-05:00"
 }
