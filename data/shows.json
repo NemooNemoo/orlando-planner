@@ -592,12 +592,6 @@
     "start": "2026-12-26T11:05-05:00"
    },
    {
-    "end": "2026-12-26T11:15-05:00",
-    "id": "7b79e739-c540-4ea5-a4c8-f8d8bac5719b",
-    "name": "Meet the Legendary Warrior in China",
-    "start": "2026-12-26T11:15-05:00"
-   },
-   {
     "end": "2026-12-26T11:30-05:00",
     "id": "59077748-411e-432e-bb9b-4b77942e5a50",
     "name": "Italy Pavilion – La Befana",
@@ -680,12 +674,6 @@
     "id": "c5f6c7e4-d5cd-4d71-8e02-57d8bb43b3ba",
     "name": "Voices of Liberty - Voices of the Season",
     "start": "2026-12-26T12:15-05:00"
-   },
-   {
-    "end": "2026-12-26T12:25-05:00",
-    "id": "7b79e739-c540-4ea5-a4c8-f8d8bac5719b",
-    "name": "Meet the Legendary Warrior in China",
-    "start": "2026-12-26T12:25-05:00"
    },
    {
     "end": "2026-12-26T12:30-05:00",
@@ -868,12 +856,6 @@
     "start": "2026-12-26T14:20-05:00"
    },
    {
-    "end": "2026-12-26T14:20-05:00",
-    "id": "7b79e739-c540-4ea5-a4c8-f8d8bac5719b",
-    "name": "Meet the Legendary Warrior in China",
-    "start": "2026-12-26T14:20-05:00"
-   },
-   {
     "end": "2026-12-26T14:30-05:00",
     "id": "c5f6c7e4-d5cd-4d71-8e02-57d8bb43b3ba",
     "name": "Voices of Liberty - Voices of the Season",
@@ -979,12 +961,6 @@
     "end": "2026-12-26T15:30-05:00",
     "id": "59077748-411e-432e-bb9b-4b77942e5a50",
     "name": "Italy Pavilion – La Befana",
-    "start": "2026-12-26T15:30-05:00"
-   },
-   {
-    "end": "2026-12-26T15:30-05:00",
-    "id": "7b79e739-c540-4ea5-a4c8-f8d8bac5719b",
-    "name": "Meet the Legendary Warrior in China",
     "start": "2026-12-26T15:30-05:00"
    },
    {
@@ -2282,12 +2258,6 @@
     "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
     "name": "Raptor Encounter",
     "start": "2026-12-26T10:00-05:00"
-   },
-   {
-    "end": "2026-12-26T10:15-05:00",
-    "id": "6b75fcf4-ba04-4363-984a-4be8c9afb299",
-    "name": "The Grinchmas™ Who-liday Spectacular",
-    "start": "2026-12-26T10:15-05:00"
    },
    {
     "end": "2026-12-26T10:20-05:00",
@@ -4026,5 +3996,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-26T08:31-05:00"
+ "updated": "2026-12-26T08:45-05:00"
 }
