@@ -1647,12 +1647,6 @@
    },
    {
     "end": "2026-12-26T10:00-05:00",
-    "id": "a7763ca6-bca3-4e78-b75c-22886aa06bec",
-    "name": "The Little Mermaid – A Musical Adventure",
-    "start": "2026-12-26T10:00-05:00"
-   },
-   {
-    "end": "2026-12-26T10:00-05:00",
     "id": "847ab726-3672-42fd-a232-df7a3fb2baf7",
     "name": "The Record Setters",
     "start": "2026-12-26T10:00-05:00"
@@ -2229,12 +2223,6 @@
    }
   ],
   "islands_of_adventure": [
-   {
-    "end": "2026-12-26T09:45-05:00",
-    "id": "c6c26dd9-bb82-49de-9fca-9245be6a8081",
-    "name": "Meet Spider-Man and the Marvel® Super Heroes",
-    "start": "2026-12-26T09:45-05:00"
-   },
    {
     "end": "2026-12-26T10:00-05:00",
     "id": "ea72aa9c-3d89-4593-9fe8-ff25c88289a8",
@@ -2936,18 +2924,6 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2026-12-26T09:45-05:00",
-    "id": "14af192d-dfce-4bdb-bf5c-1c1957499a6a",
-    "name": "Meet SpongeBob SquarePants and Friends",
-    "start": "2026-12-26T09:45-05:00"
-   },
-   {
-    "end": "2026-12-26T09:50-05:00",
-    "id": "a492aa01-6f29-43f0-9aec-8adcb8da4674",
-    "name": "Meet The TRANSFORMERS™",
-    "start": "2026-12-26T09:50-05:00"
-   },
-   {
     "end": "2026-12-26T10:00-05:00",
     "id": "a54b961b-06d3-492c-88b5-201cb32399c2",
     "name": "DreamWorks Character Zone",
@@ -2969,12 +2945,6 @@
     "end": "2026-12-26T10:00-05:00",
     "id": "333c6657-2a9f-4423-a7a2-bf0230bf669a",
     "name": "Shrek’s Swamp Meet",
-    "start": "2026-12-26T10:00-05:00"
-   },
-   {
-    "end": "2026-12-26T10:00-05:00",
-    "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
-    "name": "The Tales of Beedle the Bard",
     "start": "2026-12-26T10:00-05:00"
    },
    {
@@ -3924,5 +3894,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-26T09:45-05:00"
+ "updated": "2026-12-26T10:01-05:00"
 }
