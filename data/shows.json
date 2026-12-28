@@ -2140,18 +2140,6 @@
   ],
   "islands_of_adventure": [
    {
-    "end": "2026-12-28T15:45-05:00",
-    "id": "ea72aa9c-3d89-4593-9fe8-ff25c88289a8",
-    "name": "Classic Comic Book Characters",
-    "start": "2026-12-28T15:45-05:00"
-   },
-   {
-    "end": "2026-12-28T15:45-05:00",
-    "id": "9ad98d6a-e81a-4408-b5df-1ea832fe0b19",
-    "name": "Oh! The Stories You'll Hear!™",
-    "start": "2026-12-28T15:45-05:00"
-   },
-   {
     "end": "2026-12-28T16:00-05:00",
     "id": "cc2f2601-09d2-43b8-83ef-2a367b929761",
     "name": "Triwizard Spirit Rally",
@@ -2652,5 +2640,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-28T15:45-05:00"
+ "updated": "2026-12-28T16:01-05:00"
 }
