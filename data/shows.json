@@ -2056,12 +2056,6 @@
   ],
   "islands_of_adventure": [
    {
-    "end": "2026-12-29T17:40-05:00",
-    "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
-    "name": "Raptor Encounter",
-    "start": "2026-12-29T17:40-05:00"
-   },
-   {
     "end": "2026-12-29T18:20-05:00",
     "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
     "name": "Raptor Encounter",
@@ -2342,30 +2336,6 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2026-12-29T17:30-05:00",
-    "id": "1524b67b-4984-4a80-9d9f-753b8482c6f0",
-    "name": "Celestina Warbeck and the Banshees",
-    "start": "2026-12-29T17:30-05:00"
-   },
-   {
-    "end": "2026-12-29T17:30-05:00",
-    "id": "c85d936f-c5b7-490b-880b-6f0bf44ba557",
-    "name": "DreamWorks Imagination Celebration",
-    "start": "2026-12-29T17:30-05:00"
-   },
-   {
-    "end": "2026-12-29T17:30-05:00",
-    "id": "2436bad1-f319-44d5-98ac-a283b81956c6",
-    "name": "The Bourne Stuntacular",
-    "start": "2026-12-29T17:30-05:00"
-   },
-   {
-    "end": "2026-12-29T17:30-05:00",
-    "id": "249e91e4-69ad-44c9-b9db-6db394996fb3",
-    "name": "Universal's Holiday Parade Featuring Macy's",
-    "start": "2026-12-29T17:30-05:00"
-   },
-   {
     "end": "2026-12-29T18:00-05:00",
     "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
     "name": "The Tales of Beedle the Bard",
@@ -2430,5 +2400,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-29T17:30-05:00"
+ "updated": "2026-12-29T17:45-05:00"
 }
