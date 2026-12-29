@@ -1398,18 +1398,6 @@
   ],
   "epic_universe": [
    {
-    "end": "2026-12-28T19:00-05:00",
-    "id": "4cd6ac88-3945-49bb-ad20-2ce04a3f9628",
-    "name": "Meet Mario and Luigi",
-    "start": "2026-12-28T19:00-05:00"
-   },
-   {
-    "end": "2026-12-28T19:00-05:00",
-    "id": "e3dd1ecd-f674-4aa7-83d9-9c7b4a8c886d",
-    "name": "The Untrainable Dragon",
-    "start": "2026-12-28T19:00-05:00"
-   },
-   {
     "end": "2026-12-28T20:00-05:00",
     "id": "4cd6ac88-3945-49bb-ad20-2ce04a3f9628",
     "name": "Meet Mario and Luigi",
@@ -2044,12 +2032,6 @@
   ],
   "islands_of_adventure": [
    {
-    "end": "2026-12-28T19:20-05:00",
-    "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
-    "name": "Raptor Encounter",
-    "start": "2026-12-28T19:20-05:00"
-   },
-   {
     "end": "2026-12-28T19:40-05:00",
     "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
     "name": "Raptor Encounter",
@@ -2276,12 +2258,6 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2026-12-28T19:00-05:00",
-    "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
-    "name": "The Tales of Beedle the Bard",
-    "start": "2026-12-28T19:00-05:00"
-   },
-   {
     "end": "2026-12-28T19:30-05:00",
     "id": "1524b67b-4984-4a80-9d9f-753b8482c6f0",
     "name": "Celestina Warbeck and the Banshees",
@@ -2304,5 +2280,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-28T19:01-05:00"
+ "updated": "2026-12-28T19:15-05:00"
 }
