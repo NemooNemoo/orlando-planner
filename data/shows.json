@@ -2294,18 +2294,6 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2026-12-29T18:30-05:00",
-    "id": "1524b67b-4984-4a80-9d9f-753b8482c6f0",
-    "name": "Celestina Warbeck and the Banshees",
-    "start": "2026-12-29T18:30-05:00"
-   },
-   {
-    "end": "2026-12-29T18:30-05:00",
-    "id": "c85d936f-c5b7-490b-880b-6f0bf44ba557",
-    "name": "DreamWorks Imagination Celebration",
-    "start": "2026-12-29T18:30-05:00"
-   },
-   {
     "end": "2026-12-29T18:45-05:00",
     "id": "1cf7e8a5-6611-44a9-acf1-fbff7a835056",
     "name": "Universal Horror Make-Up Show featuring Blumhouse",
@@ -2340,5 +2328,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-29T18:30-05:00"
+ "updated": "2026-12-29T18:45-05:00"
 }
