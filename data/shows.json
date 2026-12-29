@@ -1410,12 +1410,6 @@
   ],
   "epic_universe": [
    {
-    "end": "2026-12-29T09:20-05:00",
-    "id": "4cd6ac88-3945-49bb-ad20-2ce04a3f9628",
-    "name": "Meet Mario and Luigi",
-    "start": "2026-12-29T09:20-05:00"
-   },
-   {
     "end": "2026-12-29T09:40-05:00",
     "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
     "name": "Meet Princess Peach",
@@ -1742,12 +1736,6 @@
     "start": "2026-12-29T09:00-05:00"
    },
    {
-    "end": "2026-12-29T09:00-05:00",
-    "id": "0e7426d1-7406-4e7c-9da6-ac6c126211c6",
-    "name": "Meet Joy at Pixar Plaza",
-    "start": "2026-12-29T09:00-05:00"
-   },
-   {
     "end": "2026-12-29T18:00-05:00",
     "id": "27f9fc86-2341-4bf4-8cbf-67fc16a841f1",
     "name": "Meet Olaf at Celebrity Spotlight",
@@ -1760,21 +1748,9 @@
     "start": "2026-12-29T09:30-05:00"
    },
    {
-    "end": "2026-12-29T09:30-05:00",
-    "id": "0e7426d1-7406-4e7c-9da6-ac6c126211c6",
-    "name": "Meet Joy at Pixar Plaza",
-    "start": "2026-12-29T09:30-05:00"
-   },
-   {
     "end": "2026-12-29T10:00-05:00",
     "id": "bc2c2ffe-3cf0-4e75-a408-bf5e86515c4c",
     "name": "Green Army Drum Corps",
-    "start": "2026-12-29T10:00-05:00"
-   },
-   {
-    "end": "2026-12-29T10:00-05:00",
-    "id": "0e7426d1-7406-4e7c-9da6-ac6c126211c6",
-    "name": "Meet Joy at Pixar Plaza",
     "start": "2026-12-29T10:00-05:00"
    },
    {
@@ -1814,12 +1790,6 @@
     "start": "2026-12-29T10:30-05:00"
    },
    {
-    "end": "2026-12-29T10:30-05:00",
-    "id": "0e7426d1-7406-4e7c-9da6-ac6c126211c6",
-    "name": "Meet Joy at Pixar Plaza",
-    "start": "2026-12-29T10:30-05:00"
-   },
-   {
     "end": "2026-12-29T10:35-05:00",
     "id": "a7763ca6-bca3-4e78-b75c-22886aa06bec",
     "name": "The Little Mermaid – A Musical Adventure",
@@ -1841,12 +1811,6 @@
     "end": "2026-12-29T11:00-05:00",
     "id": "bc2c2ffe-3cf0-4e75-a408-bf5e86515c4c",
     "name": "Green Army Drum Corps",
-    "start": "2026-12-29T11:00-05:00"
-   },
-   {
-    "end": "2026-12-29T11:00-05:00",
-    "id": "0e7426d1-7406-4e7c-9da6-ac6c126211c6",
-    "name": "Meet Joy at Pixar Plaza",
     "start": "2026-12-29T11:00-05:00"
    },
    {
@@ -1892,12 +1856,6 @@
     "start": "2026-12-29T11:30-05:00"
    },
    {
-    "end": "2026-12-29T11:30-05:00",
-    "id": "0e7426d1-7406-4e7c-9da6-ac6c126211c6",
-    "name": "Meet Joy at Pixar Plaza",
-    "start": "2026-12-29T11:30-05:00"
-   },
-   {
     "end": "2026-12-29T11:45-05:00",
     "id": "a7763ca6-bca3-4e78-b75c-22886aa06bec",
     "name": "The Little Mermaid – A Musical Adventure",
@@ -1925,12 +1883,6 @@
     "end": "2026-12-29T12:00-05:00",
     "id": "7357772c-6b11-4a8d-af97-05a1bb45f001",
     "name": "Indiana Jones™ Epic Stunt Spectacular!",
-    "start": "2026-12-29T12:00-05:00"
-   },
-   {
-    "end": "2026-12-29T12:00-05:00",
-    "id": "0e7426d1-7406-4e7c-9da6-ac6c126211c6",
-    "name": "Meet Joy at Pixar Plaza",
     "start": "2026-12-29T12:00-05:00"
    },
    {
@@ -1973,12 +1925,6 @@
     "end": "2026-12-29T12:30-05:00",
     "id": "d07a17c2-7720-4db7-b12a-a68ecdb51108",
     "name": "Hollygroove Swingin’",
-    "start": "2026-12-29T12:30-05:00"
-   },
-   {
-    "end": "2026-12-29T12:30-05:00",
-    "id": "0e7426d1-7406-4e7c-9da6-ac6c126211c6",
-    "name": "Meet Joy at Pixar Plaza",
     "start": "2026-12-29T12:30-05:00"
    },
    {
@@ -2054,12 +2000,6 @@
     "start": "2026-12-29T14:00-05:00"
    },
    {
-    "end": "2026-12-29T14:00-05:00",
-    "id": "0e7426d1-7406-4e7c-9da6-ac6c126211c6",
-    "name": "Meet Joy at Pixar Plaza",
-    "start": "2026-12-29T14:00-05:00"
-   },
-   {
     "end": "2026-12-29T14:05-05:00",
     "id": "a7763ca6-bca3-4e78-b75c-22886aa06bec",
     "name": "The Little Mermaid – A Musical Adventure",
@@ -2081,12 +2021,6 @@
     "end": "2026-12-29T14:30-05:00",
     "id": "d91a0e9a-8652-4036-822f-e7b12b381273",
     "name": "For the First Time in Forever: A Frozen Sing-Along Celebration",
-    "start": "2026-12-29T14:30-05:00"
-   },
-   {
-    "end": "2026-12-29T14:30-05:00",
-    "id": "0e7426d1-7406-4e7c-9da6-ac6c126211c6",
-    "name": "Meet Joy at Pixar Plaza",
     "start": "2026-12-29T14:30-05:00"
    },
    {
@@ -2120,12 +2054,6 @@
     "start": "2026-12-29T15:00-05:00"
    },
    {
-    "end": "2026-12-29T15:00-05:00",
-    "id": "0e7426d1-7406-4e7c-9da6-ac6c126211c6",
-    "name": "Meet Joy at Pixar Plaza",
-    "start": "2026-12-29T15:00-05:00"
-   },
-   {
     "end": "2026-12-29T15:05-05:00",
     "id": "1bbce25c-36eb-4d16-9216-4a1bbd46932b",
     "name": "Disney Jr. Mickey Mouse Clubhouse Live!",
@@ -2153,12 +2081,6 @@
     "end": "2026-12-29T15:30-05:00",
     "id": "d91a0e9a-8652-4036-822f-e7b12b381273",
     "name": "For the First Time in Forever: A Frozen Sing-Along Celebration",
-    "start": "2026-12-29T15:30-05:00"
-   },
-   {
-    "end": "2026-12-29T15:30-05:00",
-    "id": "0e7426d1-7406-4e7c-9da6-ac6c126211c6",
-    "name": "Meet Joy at Pixar Plaza",
     "start": "2026-12-29T15:30-05:00"
    },
    {
@@ -2201,12 +2123,6 @@
     "end": "2026-12-29T16:00-05:00",
     "id": "d07a17c2-7720-4db7-b12a-a68ecdb51108",
     "name": "Hollygroove Swingin’",
-    "start": "2026-12-29T16:00-05:00"
-   },
-   {
-    "end": "2026-12-29T16:00-05:00",
-    "id": "0e7426d1-7406-4e7c-9da6-ac6c126211c6",
-    "name": "Meet Joy at Pixar Plaza",
     "start": "2026-12-29T16:00-05:00"
    },
    {
@@ -3086,40 +3002,10 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2026-12-29T09:15-05:00",
-    "id": "14af192d-dfce-4bdb-bf5c-1c1957499a6a",
-    "name": "Meet SpongeBob SquarePants and Friends",
-    "start": "2026-12-29T09:15-05:00"
-   },
-   {
-    "end": "2026-12-29T09:20-05:00",
-    "id": "17dd3a01-3127-4e22-8d73-35680fa8b034",
-    "name": "Illumination Theater",
-    "start": "2026-12-29T09:20-05:00"
-   },
-   {
-    "end": "2026-12-29T09:20-05:00",
-    "id": "333c6657-2a9f-4423-a7a2-bf0230bf669a",
-    "name": "Shrek’s Swamp Meet",
-    "start": "2026-12-29T09:20-05:00"
-   },
-   {
-    "end": "2026-12-29T09:25-05:00",
-    "id": "a492aa01-6f29-43f0-9aec-8adcb8da4674",
-    "name": "Meet The TRANSFORMERS™",
-    "start": "2026-12-29T09:25-05:00"
-   },
-   {
     "end": "2026-12-29T09:30-05:00",
     "id": "55222885-493c-4280-b295-6fd7c609f12d",
     "name": "Hollywood Character Zone",
     "start": "2026-12-29T09:30-05:00"
-   },
-   {
-    "end": "2026-12-29T09:40-05:00",
-    "id": "17dd3a01-3127-4e22-8d73-35680fa8b034",
-    "name": "Illumination Theater",
-    "start": "2026-12-29T09:40-05:00"
    },
    {
     "end": "2026-12-29T09:40-05:00",
@@ -3228,12 +3114,6 @@
     "id": "55222885-493c-4280-b295-6fd7c609f12d",
     "name": "Hollywood Character Zone",
     "start": "2026-12-29T10:30-05:00"
-   },
-   {
-    "end": "2026-12-29T10:40-05:00",
-    "id": "17dd3a01-3127-4e22-8d73-35680fa8b034",
-    "name": "Illumination Theater",
-    "start": "2026-12-29T10:40-05:00"
    },
    {
     "end": "2026-12-29T10:40-05:00",
@@ -3915,12 +3795,6 @@
    },
    {
     "end": "2026-12-29T15:30-05:00",
-    "id": "17dd3a01-3127-4e22-8d73-35680fa8b034",
-    "name": "Illumination Theater",
-    "start": "2026-12-29T15:30-05:00"
-   },
-   {
-    "end": "2026-12-29T15:30-05:00",
     "id": "333c6657-2a9f-4423-a7a2-bf0230bf669a",
     "name": "Shrek’s Swamp Meet",
     "start": "2026-12-29T15:30-05:00"
@@ -4122,5 +3996,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-29T09:15-05:00"
+ "updated": "2026-12-29T09:31-05:00"
 }
