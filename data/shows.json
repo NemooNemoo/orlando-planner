@@ -1254,22 +1254,10 @@
   ],
   "epic_universe": [
    {
-    "end": "2026-12-30T12:40-05:00",
-    "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
-    "name": "Meet Princess Peach",
-    "start": "2026-12-30T12:40-05:00"
-   },
-   {
     "end": "2026-12-30T12:50-05:00",
     "id": "e3dd1ecd-f674-4aa7-83d9-9c7b4a8c886d",
     "name": "The Untrainable Dragon",
     "start": "2026-12-30T12:50-05:00"
-   },
-   {
-    "end": "2026-12-30T12:55-05:00",
-    "id": "9c409ec9-a805-456c-96fc-d867cc5bc81b",
-    "name": "Le Cirque Arcanus™",
-    "start": "2026-12-30T12:55-05:00"
    },
    {
     "end": "2026-12-30T13:40-05:00",
@@ -2099,12 +2087,6 @@
    },
    {
     "end": "2026-12-30T13:00-05:00",
-    "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
-    "name": "Raptor Encounter",
-    "start": "2026-12-30T13:00-05:00"
-   },
-   {
-    "end": "2026-12-30T13:00-05:00",
     "id": "680e7dd6-fda1-4609-935c-2c47e2485207",
     "name": "Who-ville Tree Lot",
     "start": "2026-12-30T13:00-05:00"
@@ -2605,18 +2587,6 @@
    }
   ],
   "universal_studios_florida": [
-   {
-    "end": "2026-12-30T12:35-05:00",
-    "id": "55222885-493c-4280-b295-6fd7c609f12d",
-    "name": "Hollywood Character Zone",
-    "start": "2026-12-30T12:35-05:00"
-   },
-   {
-    "end": "2026-12-30T12:40-05:00",
-    "id": "fa701040-b46a-4291-afb9-b8dc2c8e9a16",
-    "name": "¡Vamos! – Báilalo",
-    "start": "2026-12-30T12:40-05:00"
-   },
    {
     "end": "2026-12-30T12:45-05:00",
     "id": "a492aa01-6f29-43f0-9aec-8adcb8da4674",
@@ -3258,5 +3228,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-30T12:37-05:00"
+ "updated": "2026-12-30T12:45-05:00"
 }
