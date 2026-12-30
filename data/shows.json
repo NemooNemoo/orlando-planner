@@ -1416,12 +1416,6 @@
     "start": "2026-12-29T19:00-05:00"
    },
    {
-    "end": "2026-12-29T19:05-05:00",
-    "id": "9c409ec9-a805-456c-96fc-d867cc5bc81b",
-    "name": "Le Cirque Arcanus™",
-    "start": "2026-12-29T19:05-05:00"
-   },
-   {
     "end": "2026-12-29T19:20-05:00",
     "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
     "name": "Meet Princess Peach",
@@ -2294,12 +2288,6 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2026-12-29T18:45-05:00",
-    "id": "1cf7e8a5-6611-44a9-acf1-fbff7a835056",
-    "name": "Universal Horror Make-Up Show featuring Blumhouse",
-    "start": "2026-12-29T18:45-05:00"
-   },
-   {
     "end": "2026-12-29T19:00-05:00",
     "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
     "name": "The Tales of Beedle the Bard",
@@ -2328,5 +2316,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-29T18:45-05:00"
+ "updated": "2026-12-29T19:01-05:00"
 }
