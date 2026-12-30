@@ -1254,12 +1254,6 @@
   ],
   "epic_universe": [
    {
-    "end": "2026-12-30T18:10-05:00",
-    "id": "e3dd1ecd-f674-4aa7-83d9-9c7b4a8c886d",
-    "name": "The Untrainable Dragon",
-    "start": "2026-12-30T18:10-05:00"
-   },
-   {
     "end": "2026-12-30T18:20-05:00",
     "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
     "name": "Meet Princess Peach",
@@ -2192,12 +2186,6 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2026-12-30T18:15-05:00",
-    "id": "2436bad1-f319-44d5-98ac-a283b81956c6",
-    "name": "The Bourne Stuntacular",
-    "start": "2026-12-30T18:15-05:00"
-   },
-   {
     "end": "2026-12-30T18:30-05:00",
     "id": "1524b67b-4984-4a80-9d9f-753b8482c6f0",
     "name": "Celestina Warbeck and the Banshees",
@@ -2244,5 +2232,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-30T18:01-05:00"
+ "updated": "2026-12-30T18:15-05:00"
 }
