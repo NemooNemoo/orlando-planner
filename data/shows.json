@@ -538,12 +538,6 @@
     "start": "2026-12-30T09:00-05:00"
    },
    {
-    "end": "2026-12-30T18:30-05:00",
-    "id": "33bd3bad-6803-4c5e-97ac-f7e31261a604",
-    "name": "Meet Anna and Elsa at Royal Sommerhus",
-    "start": "2026-12-30T09:15-05:00"
-   },
-   {
     "end": "2026-12-30T09:30-05:00",
     "id": "3beaa9a5-6404-4446-bfd1-e0d0eea65e85",
     "name": "JAMMitors",
@@ -560,6 +554,12 @@
     "id": "dec242f1-31bf-42ef-86f7-f5358f2f2359",
     "name": "France Pavilion – Père Noël",
     "start": "2026-12-30T10:00-05:00"
+   },
+   {
+    "end": "2026-12-30T18:30-05:00",
+    "id": "33bd3bad-6803-4c5e-97ac-f7e31261a604",
+    "name": "Meet Anna and Elsa at Royal Sommerhus",
+    "start": "2026-12-30T10:15-05:00"
    },
    {
     "end": "2026-12-30T10:30-05:00",
@@ -3948,5 +3948,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-30T07:45-05:00"
+ "updated": "2026-12-30T08:01-05:00"
 }
