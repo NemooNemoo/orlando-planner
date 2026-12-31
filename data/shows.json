@@ -2089,18 +2089,6 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2026-12-30T22:00-05:00",
-    "id": "5c5dec98-962b-4808-ac6d-09feb283b771",
-    "name": "CineSational: A Symphonic Spectacular",
-    "start": "2026-12-30T22:00-05:00"
-   },
-   {
-    "end": "2026-12-30T22:00-05:00",
-    "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
-    "name": "The Tales of Beedle the Bard",
-    "start": "2026-12-30T22:00-05:00"
-   },
-   {
     "end": "2026-12-30T22:30-05:00",
     "id": "1524b67b-4984-4a80-9d9f-753b8482c6f0",
     "name": "Celestina Warbeck and the Banshees",
@@ -2111,5 +2099,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-30T22:01-05:00"
+ "updated": "2026-12-30T22:15-05:00"
 }
