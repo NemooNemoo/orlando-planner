@@ -1677,8 +1677,8 @@
    },
    {
     "end": "2026-12-31T21:30-05:00",
-    "id": "1524b67b-4984-4a80-9d9f-753b8482c6f0",
-    "name": "Celestina Warbeck and the Banshees",
+    "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
+    "name": "The Tales of Beedle the Bard",
     "start": "2026-12-31T21:30-05:00"
    },
    {
@@ -1692,17 +1692,11 @@
     "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
     "name": "The Tales of Beedle the Bard",
     "start": "2026-12-31T22:00-05:00"
-   },
-   {
-    "end": "2026-12-31T22:30-05:00",
-    "id": "1524b67b-4984-4a80-9d9f-753b8482c6f0",
-    "name": "Celestina Warbeck and the Banshees",
-    "start": "2026-12-31T22:30-05:00"
    }
   ],
   "volcano_bay": []
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-31T18:01-05:00"
+ "updated": "2026-12-31T18:15-05:00"
 }
