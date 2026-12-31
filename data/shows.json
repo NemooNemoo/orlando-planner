@@ -1254,18 +1254,6 @@
   ],
   "epic_universe": [
    {
-    "end": "2026-12-30T21:30-05:00",
-    "id": "4cd6ac88-3945-49bb-ad20-2ce04a3f9628",
-    "name": "Meet Mario and Luigi",
-    "start": "2026-12-30T21:30-05:00"
-   },
-   {
-    "end": "2026-12-30T21:30-05:00",
-    "id": "a872883d-761b-4dda-a124-5dadcfa9e5ae",
-    "name": "Universal Celestial Goodnight",
-    "start": "2026-12-30T21:30-05:00"
-   },
-   {
     "end": "2026-12-30T22:20-05:00",
     "id": "f6dc44e3-02f4-414d-9adc-c3c342efa275",
     "name": "Meet Princess Peach",
@@ -2101,12 +2089,6 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2026-12-30T21:30-05:00",
-    "id": "1524b67b-4984-4a80-9d9f-753b8482c6f0",
-    "name": "Celestina Warbeck and the Banshees",
-    "start": "2026-12-30T21:30-05:00"
-   },
-   {
     "end": "2026-12-30T22:00-05:00",
     "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
     "name": "The Tales of Beedle the Bard",
@@ -2123,5 +2105,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-30T21:30-05:00"
+ "updated": "2026-12-30T21:45-05:00"
 }
