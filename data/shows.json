@@ -1252,14 +1252,7 @@
     "start": "2026-12-30T21:15-05:00"
    }
   ],
-  "epic_universe": [
-   {
-    "end": "2026-12-30T23:30-05:00",
-    "id": "4cd6ac88-3945-49bb-ad20-2ce04a3f9628",
-    "name": "Meet Mario and Luigi",
-    "start": "2026-12-30T23:30-05:00"
-   }
-  ],
+  "epic_universe": [],
   "hollywood_studios": [
    {
     "end": "2026-12-30T20:00-05:00",
@@ -2080,5 +2073,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-30T23:31-05:00"
+ "updated": "2026-12-30T23:45-05:00"
 }
