@@ -888,18 +888,6 @@
   ],
   "epic_universe": [
    {
-    "end": "2027-01-01T17:20-05:00",
-    "id": "e3dd1ecd-f674-4aa7-83d9-9c7b4a8c886d",
-    "name": "The Untrainable Dragon",
-    "start": "2027-01-01T17:20-05:00"
-   },
-   {
-    "end": "2027-01-01T17:25-05:00",
-    "id": "9c409ec9-a805-456c-96fc-d867cc5bc81b",
-    "name": "Le Cirque Arcanus™",
-    "start": "2027-01-01T17:25-05:00"
-   },
-   {
     "end": "2027-01-01T18:10-05:00",
     "id": "e3dd1ecd-f674-4aa7-83d9-9c7b4a8c886d",
     "name": "The Untrainable Dragon",
@@ -1364,12 +1352,6 @@
     "start": "2027-01-01T16:45-05:00"
    },
    {
-    "end": "2027-01-01T17:00-05:00",
-    "id": "a7763ca6-bca3-4e78-b75c-22886aa06bec",
-    "name": "The Little Mermaid – A Musical Adventure",
-    "start": "2027-01-01T17:00-05:00"
-   },
-   {
     "end": "2027-01-01T17:10-05:00",
     "id": "69cb35f2-c58e-4b44-88c9-ea0cc720e075",
     "name": "Disney Villains: Unfairly Ever After",
@@ -1397,12 +1379,6 @@
     "end": "2027-01-01T17:35-05:00",
     "id": "1bbce25c-36eb-4d16-9216-4a1bbd46932b",
     "name": "Disney Jr. Mickey Mouse Clubhouse Live!",
-    "start": "2027-01-01T17:35-05:00"
-   },
-   {
-    "end": "2027-01-01T17:35-05:00",
-    "id": "a7763ca6-bca3-4e78-b75c-22886aa06bec",
-    "name": "The Little Mermaid – A Musical Adventure",
     "start": "2027-01-01T17:35-05:00"
    },
    {
@@ -1466,12 +1442,6 @@
     "id": "6b75fcf4-ba04-4363-984a-4be8c9afb299",
     "name": "The Grinchmas™ Who-liday Spectacular",
     "start": "2027-01-01T17:30-05:00"
-   },
-   {
-    "end": "2027-01-01T17:40-05:00",
-    "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
-    "name": "Raptor Encounter",
-    "start": "2027-01-01T17:40-05:00"
    },
    {
     "end": "2027-01-01T18:00-05:00",
@@ -1812,5 +1782,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2027-01-01T17:15-05:00"
+ "updated": "2027-01-01T17:31-05:00"
 }
