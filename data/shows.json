@@ -708,12 +708,6 @@
   ],
   "epic_universe": [
    {
-    "end": "2026-12-31T19:05-05:00",
-    "id": "9c409ec9-a805-456c-96fc-d867cc5bc81b",
-    "name": "Le Cirque Arcanus™",
-    "start": "2026-12-31T19:05-05:00"
-   },
-   {
     "end": "2026-12-31T19:50-05:00",
     "id": "9c409ec9-a805-456c-96fc-d867cc5bc81b",
     "name": "Le Cirque Arcanus™",
@@ -1632,5 +1626,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2026-12-31T19:01-05:00"
+ "updated": "2026-12-31T19:15-05:00"
 }
