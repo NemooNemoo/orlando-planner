@@ -888,12 +888,6 @@
   ],
   "epic_universe": [
    {
-    "end": "2027-01-01T11:20-05:00",
-    "id": "e3dd1ecd-f674-4aa7-83d9-9c7b4a8c886d",
-    "name": "The Untrainable Dragon",
-    "start": "2027-01-01T11:20-05:00"
-   },
-   {
     "end": "2027-01-01T11:30-05:00",
     "id": "51dbb526-42a7-4965-a921-d37294a39619",
     "name": "Meet Captain Cacao",
@@ -2210,36 +2204,6 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2027-01-01T11:15-05:00",
-    "id": "14af192d-dfce-4bdb-bf5c-1c1957499a6a",
-    "name": "Meet SpongeBob SquarePants and Friends",
-    "start": "2027-01-01T11:15-05:00"
-   },
-   {
-    "end": "2027-01-01T11:15-05:00",
-    "id": "2436bad1-f319-44d5-98ac-a283b81956c6",
-    "name": "The Bourne Stuntacular",
-    "start": "2027-01-01T11:15-05:00"
-   },
-   {
-    "end": "2027-01-01T11:20-05:00",
-    "id": "17dd3a01-3127-4e22-8d73-35680fa8b034",
-    "name": "Illumination Theater",
-    "start": "2027-01-01T11:20-05:00"
-   },
-   {
-    "end": "2027-01-01T11:20-05:00",
-    "id": "333c6657-2a9f-4423-a7a2-bf0230bf669a",
-    "name": "Shrek’s Swamp Meet",
-    "start": "2027-01-01T11:20-05:00"
-   },
-   {
-    "end": "2027-01-01T11:20-05:00",
-    "id": "2f4690b4-72b0-4845-bcce-9e735397d60b",
-    "name": "The Blues Brothers® Show",
-    "start": "2027-01-01T11:20-05:00"
-   },
-   {
     "end": "2027-01-01T11:30-05:00",
     "id": "1524b67b-4984-4a80-9d9f-753b8482c6f0",
     "name": "Celestina Warbeck and the Banshees",
@@ -3018,5 +2982,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2027-01-01T11:15-05:00"
+ "updated": "2027-01-01T11:31-05:00"
 }
