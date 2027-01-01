@@ -2516,12 +2516,6 @@
     "start": "2027-01-01T09:45-05:00"
    },
    {
-    "end": "2027-01-01T09:50-05:00",
-    "id": "a492aa01-6f29-43f0-9aec-8adcb8da4674",
-    "name": "Meet The TRANSFORMERS™",
-    "start": "2027-01-01T09:50-05:00"
-   },
-   {
     "end": "2027-01-01T10:00-05:00",
     "id": "a54b961b-06d3-492c-88b5-201cb32399c2",
     "name": "DreamWorks Character Zone",
@@ -3315,12 +3309,6 @@
    },
    {
     "end": "2027-01-01T15:40-05:00",
-    "id": "a492aa01-6f29-43f0-9aec-8adcb8da4674",
-    "name": "Meet The TRANSFORMERS™",
-    "start": "2027-01-01T15:40-05:00"
-   },
-   {
-    "end": "2027-01-01T15:40-05:00",
     "id": "2f4690b4-72b0-4845-bcce-9e735397d60b",
     "name": "The Blues Brothers® Show",
     "start": "2027-01-01T15:40-05:00"
@@ -3510,5 +3498,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2027-01-01T08:15-05:00"
+ "updated": "2027-01-01T08:30-05:00"
 }
