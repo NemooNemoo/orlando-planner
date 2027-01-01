@@ -1426,18 +1426,6 @@
   ],
   "islands_of_adventure": [
    {
-    "end": "2027-01-01T18:30-05:00",
-    "id": "6b75fcf4-ba04-4363-984a-4be8c9afb299",
-    "name": "The Grinchmas™ Who-liday Spectacular",
-    "start": "2027-01-01T18:30-05:00"
-   },
-   {
-    "end": "2027-01-01T18:40-05:00",
-    "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
-    "name": "Raptor Encounter",
-    "start": "2027-01-01T18:40-05:00"
-   },
-   {
     "end": "2027-01-01T19:00-05:00",
     "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
     "name": "Raptor Encounter",
@@ -1670,12 +1658,6 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2027-01-01T18:30-05:00",
-    "id": "1524b67b-4984-4a80-9d9f-753b8482c6f0",
-    "name": "Celestina Warbeck and the Banshees",
-    "start": "2027-01-01T18:30-05:00"
-   },
-   {
     "end": "2027-01-01T18:45-05:00",
     "id": "c85d936f-c5b7-490b-880b-6f0bf44ba557",
     "name": "DreamWorks Imagination Celebration",
@@ -1710,5 +1692,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2027-01-01T18:31-05:00"
+ "updated": "2027-01-01T18:45-05:00"
 }
