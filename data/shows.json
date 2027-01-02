@@ -1412,14 +1412,7 @@
     "start": "2027-01-01T21:30-05:00"
    }
   ],
-  "islands_of_adventure": [
-   {
-    "end": "2027-01-01T19:40-05:00",
-    "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
-    "name": "Raptor Encounter",
-    "start": "2027-01-01T19:40-05:00"
-   }
-  ],
+  "islands_of_adventure": [],
   "magic_kingdom": [
    {
     "end": "2027-01-01T21:00-05:00",
@@ -1634,12 +1627,6 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2027-01-01T19:30-05:00",
-    "id": "1524b67b-4984-4a80-9d9f-753b8482c6f0",
-    "name": "Celestina Warbeck and the Banshees",
-    "start": "2027-01-01T19:30-05:00"
-   },
-   {
     "end": "2027-01-01T21:00-05:00",
     "id": "5c5dec98-962b-4808-ac6d-09feb283b771",
     "name": "CineSational: A Symphonic Spectacular",
@@ -1650,5 +1637,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2027-01-01T19:30-05:00"
+ "updated": "2027-01-01T19:45-05:00"
 }
