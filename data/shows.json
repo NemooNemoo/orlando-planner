@@ -894,12 +894,6 @@
     "start": "2027-01-01T19:00-05:00"
    },
    {
-    "end": "2027-01-01T19:05-05:00",
-    "id": "9c409ec9-a805-456c-96fc-d867cc5bc81b",
-    "name": "Le Cirque Arcanus™",
-    "start": "2027-01-01T19:05-05:00"
-   },
-   {
     "end": "2027-01-01T21:30-05:00",
     "id": "a872883d-761b-4dda-a124-5dadcfa9e5ae",
     "name": "Universal Celestial Goodnight",
@@ -1426,12 +1420,6 @@
   ],
   "islands_of_adventure": [
    {
-    "end": "2027-01-01T19:00-05:00",
-    "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
-    "name": "Raptor Encounter",
-    "start": "2027-01-01T19:00-05:00"
-   },
-   {
     "end": "2027-01-01T19:20-05:00",
     "id": "28f411b9-dacc-47b1-9596-bd1383ce730d",
     "name": "Raptor Encounter",
@@ -1658,18 +1646,6 @@
   ],
   "universal_studios_florida": [
    {
-    "end": "2027-01-01T18:45-05:00",
-    "id": "c85d936f-c5b7-490b-880b-6f0bf44ba557",
-    "name": "DreamWorks Imagination Celebration",
-    "start": "2027-01-01T18:45-05:00"
-   },
-   {
-    "end": "2027-01-01T18:45-05:00",
-    "id": "1cf7e8a5-6611-44a9-acf1-fbff7a835056",
-    "name": "Universal Horror Make-Up Show featuring Blumhouse",
-    "start": "2027-01-01T18:45-05:00"
-   },
-   {
     "end": "2027-01-01T19:00-05:00",
     "id": "ec4c8603-5ccd-4af2-a7b1-0684664c0bc1",
     "name": "The Tales of Beedle the Bard",
@@ -1692,5 +1668,5 @@
  },
  "source": "https://themeparks.wiki",
  "timezone": "America/New_York",
- "updated": "2027-01-01T18:45-05:00"
+ "updated": "2027-01-01T19:01-05:00"
 }
